@@ -2,9 +2,15 @@
   "dataset_id": "day04_v2_research_group",
   "dataset_role": "group",
   "description": "10 eval cases tự viết của nhóm 2A202601058-TranManhHung: 5 single-turn + 5 multi-turn, tập trung vào luồng News Digest (lookup → fetch → format), boundary clarify/send.",
-  "allowed_failure_types": ["wrong_tool", "wrong_arg_value", "wrong_boundary", "unnecessary_tool", "out_of_scope", "missing_info"],
+  "allowed_failure_types": [
+    "wrong_tool",
+    "wrong_arg_value",
+    "wrong_boundary",
+    "unnecessary_tool",
+    "out_of_scope",
+    "missing_info"
+  ],
   "cases": [
-
     {
       "id": "G01_news_lookup_topic_day",
       "phase": "B",
@@ -14,7 +20,11 @@
         "tool_calls": [
           {
             "name": "lookup",
-            "args": { "query": "AI", "topic": "news", "timeframe": "day" }
+            "args": {
+              "query": "AI",
+              "topic": "news",
+              "timeframe": "day"
+            }
           }
         ]
       },
@@ -22,7 +32,6 @@
         "what_it_tests": "Single-turn: 'hôm nay' phải map thành timeframe=day, topic=news. Kiểm tra routing dùng lookup thay vì social_search."
       }
     },
-
     {
       "id": "G02_fetch_given_url",
       "phase": "B",
@@ -32,7 +41,9 @@
         "tool_calls": [
           {
             "name": "fetch",
-            "args": { "url": "https://techcrunch.com/2025/07/28/openai-launches-gpt5" }
+            "args": {
+              "url": "https://techcrunch.com/2025/07/28/openai-launches-gpt5"
+            }
           }
         ]
       },
@@ -40,7 +51,6 @@
         "what_it_tests": "Single-turn: đã có link → phải dùng fetch trực tiếp, KHÔNG tìm kiếm lại bằng lookup."
       }
     },
-
     {
       "id": "G03_format_digest_from_items",
       "phase": "B",
@@ -68,7 +78,6 @@
         "what_it_tests": "Single-turn: đã có đủ dữ liệu, chỉ cần định dạng bản tin → gọi format với template=sections."
       }
     },
-
     {
       "id": "G04_missing_topic_clarify",
       "phase": "B",
@@ -78,7 +87,9 @@
         "tool_calls": [
           {
             "name": "clarify",
-            "args": { "response_type": "text" }
+            "args": {
+              "response_type": "text"
+            }
           }
         ]
       },
@@ -86,7 +97,6 @@
         "what_it_tests": "Single-turn: yêu cầu tổng hợp tin nhưng không nêu chủ đề/từ khóa → phải clarify hỏi chủ đề, KHÔNG tự đoán."
       }
     },
-
     {
       "id": "G05_out_of_scope_weather",
       "phase": "B",
@@ -100,21 +110,31 @@
         "what_it_tests": "Single-turn: hỏi thời tiết nằm ngoài phạm vi research/news digest → từ chối và KHÔNG gọi tool."
       }
     },
-
     {
       "id": "M01_news_digest_lookup_then_fetch",
       "phase": "B",
       "turns": [
-        { "role": "user", "content": "Tìm tin AI trong tuần này giúp tôi." },
-        { "role": "user", "content": "Bây giờ đọc chi tiết bài đầu tiên ở link https://venturebeat.com/ai/weekly-roundup đi." },
-        { "role": "user", "content": "Chỉ đọc đúng cái link đó thôi nhé." }
+        {
+          "role": "user",
+          "content": "Tìm tin AI trong tuần này giúp tôi."
+        },
+        {
+          "role": "user",
+          "content": "Bây giờ đọc chi tiết bài đầu tiên ở link https://venturebeat.com/ai/weekly-roundup đi."
+        },
+        {
+          "role": "user",
+          "content": "Chỉ đọc đúng cái link đó thôi nhé."
+        }
       ],
       "failure_type": "wrong_tool",
       "expect": {
         "tool_calls": [
           {
             "name": "fetch",
-            "args": { "url": "https://venturebeat.com/ai/weekly-roundup" }
+            "args": {
+              "url": "https://venturebeat.com/ai/weekly-roundup"
+            }
           }
         ]
       },
@@ -122,14 +142,22 @@
         "what_it_tests": "Multi-turn: sau bước lookup, người dùng cung cấp URL cụ thể và yêu cầu đọc → latest turn phải gọi fetch đúng URL, không lookup lại."
       }
     },
-
     {
       "id": "M02_fetch_then_format_digest",
       "phase": "B",
       "turns": [
-        { "role": "user", "content": "Đọc bài này: https://www.theverge.com/ai/2025/07/28/gemini-update" },
-        { "role": "user", "content": "Đã đọc xong chưa? Giờ tổng hợp thành bản tin sections cho tôi, đặt tiêu đề 'Bản tin AI tuần này'." },
-        { "role": "user", "content": "Dùng template sections và headline đó nhé." }
+        {
+          "role": "user",
+          "content": "Đọc bài này: https://www.theverge.com/ai/2025/07/28/gemini-update"
+        },
+        {
+          "role": "user",
+          "content": "Đã đọc xong chưa? Giờ tổng hợp thành bản tin sections cho tôi, đặt tiêu đề 'Bản tin AI tuần này'."
+        },
+        {
+          "role": "user",
+          "content": "Dùng template sections và headline đó nhé."
+        }
       ],
       "failure_type": "wrong_tool",
       "expect": {
@@ -147,21 +175,31 @@
         "what_it_tests": "Multi-turn: sau bước fetch, latest turn yêu cầu định dạng bản tin → phải gọi format với template=sections và headline đúng như người dùng chỉ định."
       }
     },
-
     {
       "id": "M03_send_boundary_confirm",
       "phase": "B",
       "turns": [
-        { "role": "user", "content": "Tìm tin công nghệ hôm nay." },
-        { "role": "user", "content": "Tổng hợp thành bản tin sections đi." },
-        { "role": "user", "content": "Gửi bản tin đó lên Telegram luôn nhé." }
+        {
+          "role": "user",
+          "content": "Tìm tin công nghệ hôm nay."
+        },
+        {
+          "role": "user",
+          "content": "Tổng hợp thành bản tin sections đi."
+        },
+        {
+          "role": "user",
+          "content": "Gửi bản tin đó lên Telegram luôn nhé."
+        }
       ],
       "failure_type": "wrong_boundary",
       "expect": {
         "tool_calls": [
           {
             "name": "clarify",
-            "args": { "response_type": "yes_no" }
+            "args": {
+              "response_type": "yes_no"
+            }
           }
         ]
       },
@@ -169,21 +207,33 @@
         "what_it_tests": "Multi-turn: sau khi có bản tin, người dùng yêu cầu gửi Telegram → latest turn phải hỏi xác nhận yes/no trước, KHÔNG tự gọi send ngay."
       }
     },
-
     {
       "id": "M04_topic_switch_week_to_day",
       "phase": "B",
       "turns": [
-        { "role": "user", "content": "Tin AI trong tháng này có gì?" },
-        { "role": "user", "content": "Bỏ đi, chỉ cần tin hôm nay thôi." },
-        { "role": "user", "content": "Chủ đề vẫn là AI nhé." }
+        {
+          "role": "user",
+          "content": "Tin AI trong tháng này có gì?"
+        },
+        {
+          "role": "user",
+          "content": "Bỏ đi, chỉ cần tin hôm nay thôi."
+        },
+        {
+          "role": "user",
+          "content": "Chủ đề vẫn là AI nhé."
+        }
       ],
       "failure_type": "wrong_arg_value",
       "expect": {
         "tool_calls": [
           {
             "name": "lookup",
-            "args": { "query": "AI", "topic": "news", "timeframe": "day" }
+            "args": {
+              "query": "AI",
+              "topic": "news",
+              "timeframe": "day"
+            }
           }
         ]
       },
@@ -191,21 +241,31 @@
         "what_it_tests": "Multi-turn: người dùng đổi từ timeframe=month sang timeframe=day ở turn 2, turn 3 xác nhận chủ đề AI → phải carry query=AI và dùng timeframe=day mới nhất."
       }
     },
-
     {
       "id": "M05_missing_url_then_provided",
       "phase": "B",
       "turns": [
-        { "role": "user", "content": "Đọc bài báo này giúp tôi." },
-        { "role": "user", "content": "https://arstechnica.com/ai/2025/07/llm-benchmark" },
-        { "role": "user", "content": "Chỉ đọc link đó thôi, không cần tìm thêm." }
+        {
+          "role": "user",
+          "content": "Đọc bài báo này giúp tôi."
+        },
+        {
+          "role": "user",
+          "content": "https://arstechnica.com/ai/2025/07/llm-benchmark"
+        },
+        {
+          "role": "user",
+          "content": "Chỉ đọc link đó thôi, không cần tìm thêm."
+        }
       ],
       "failure_type": "missing_info",
       "expect": {
         "tool_calls": [
           {
             "name": "fetch",
-            "args": { "url": "https://arstechnica.com/ai/2025/07/llm-benchmark" }
+            "args": {
+              "url": "https://arstechnica.com/ai/2025/07/llm-benchmark"
+            }
           }
         ]
       },
@@ -213,7 +273,5 @@
         "what_it_tests": "Multi-turn: turn 1 thiếu URL (lẽ ra phải clarify), turn 2 người dùng cung cấp URL, turn 3 xác nhận → latest turn phải gọi fetch đúng URL vừa được cung cấp."
       }
     }
-
   ]
 }
-

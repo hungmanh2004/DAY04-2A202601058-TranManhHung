@@ -2,3 +2,6 @@ version,author,changed_artifact,artifact_version,prompt_hash,tools_hash,reason,h
 1,Hung Tran,system_prompt.md and tools.yaml,0.1.0,2601058_v1,2601058_v1,1,Change all system prompt,tool_calls,10,20,
 2,Hung Tran,system_prompt.md and tools.yaml,0.1.0,2601058_v1,2601058_v1,1,Nothing change,tool_calls,10,20,
 3,Hung Tran,system_prompt.md and tools.yaml,0.1.0,2601058_v1,2601058_v1,1,Nothing change,tool_calls,10,20,
+v1,vivian1614,system_prompt.md,v1+p91ca0aa6f224+t5fe65a123e3f,91ca0aa6f224649bbd7de4d4a118f837f8a3c5b81228e3ca1cd14f10895a2959,5fe65a123e3f103735864205318eadbc9c7feffd5012caf37a50bd09d23bd0b4,,,case_accuracy,0.7,0.75,v1_B_base_openrouter_20260729T160322424843.json
+v2,vivian1614,system_prompt.md,v2+p7bb88f570bfa+t5fe65a123e3f,7bb88f570bfa0cfd960c3a6d4e13f936be154dc39e555467063d601ff19549b3,5fe65a123e3f103735864205318eadbc9c7feffd5012caf37a50bd09d23bd0b4,,,case_accuracy,0.75,0.7,v2_B_base_openrouter_20260729T160825869294.json
+v3,vivian1614,"system_prompt.md, tools.yaml",v3+pb99039869e82+t77bf79da9a57,b99039869e8257b06b24a0b979e8b34a00f5d5d03abd4fd2c86f3bf43967250c,77bf79da9a576184d6562b79ae7b2ae06732fad89303b0cc32ae89499f298e15,,,case_accuracy,0.7,1,v3_B_base_openrouter_20260729T164038245207.json
