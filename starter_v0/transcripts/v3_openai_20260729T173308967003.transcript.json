@@ -1,0 +1,63 @@
+{
+  "transcript_id": "v3_openai_20260729T173308967003",
+  "version": "v3",
+  "artifact_version": "v3+p9b24d0266809+ta71c8cf670eb",
+  "prompt_hash": "9b24d0266809e62b3e095751d5802d8ae96abba54d08cbaaf23b1f84e57fc18b",
+  "tools_hash": "a71c8cf670eb3896e0d61e8fb8cc54f66b2e7726b17c466dfbc793260d75209d",
+  "provider": "openai",
+  "turns": [
+    {
+      "user": "hùng hôm nay ăn gì",
+      "status": "waiting_for_user",
+      "assistant_text": "Bạn có thể cung cấp thêm thông tin về tweet mà bạn đang đề cập đến không?",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "clarify",
+              "args": {
+                "question": "Bạn có thể cung cấp thêm thông tin về tweet mà bạn đang đề cập đến không?",
+                "response_type": "text"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "clarify",
+              "args": {
+                "question": "Bạn có thể cung cấp thêm thông tin về tweet mà bạn đang đề cập đến không?",
+                "response_type": "text"
+              },
+              "result": {
+                "tool": "ask_user",
+                "question": "Bạn có thể cung cấp thêm thông tin về tweet mà bạn đang đề cập đến không?",
+                "response_type": "text",
+                "options": [],
+                "awaiting_user": true
+              }
+            }
+          ]
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "clarify",
+          "args": {
+            "question": "Bạn có thể cung cấp thêm thông tin về tweet mà bạn đang đề cập đến không?",
+            "response_type": "text"
+          },
+          "result": {
+            "tool": "ask_user",
+            "question": "Bạn có thể cung cấp thêm thông tin về tweet mà bạn đang đề cập đến không?",
+            "response_type": "text",
+            "options": [],
+            "awaiting_user": true
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-07-29T17:33:08"
+}

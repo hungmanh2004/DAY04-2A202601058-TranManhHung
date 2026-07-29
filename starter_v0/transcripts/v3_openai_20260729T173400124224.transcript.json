@@ -1,0 +1,62 @@
+{
+  "transcript_id": "v3_openai_20260729T173400124224",
+  "version": "v3",
+  "artifact_version": "v3+p9b24d0266809+ta71c8cf670eb",
+  "prompt_hash": "9b24d0266809e62b3e095751d5802d8ae96abba54d08cbaaf23b1f84e57fc18b",
+  "tools_hash": "a71c8cf670eb3896e0d61e8fb8cc54f66b2e7726b17c466dfbc793260d75209d",
+  "provider": "openai",
+  "turns": [
+    {
+      "user": "hung.vn",
+      "status": "answered",
+      "assistant_text": "Có vẻ như tôi không thể truy cập vào trang web hung.vn do lỗi thời gian chờ. Bạn có thể thử lại sau hoặc cung cấp thêm thông tin để tôi có thể hỗ trợ bạn tốt hơn!",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "fetch",
+              "args": {
+                "url": "https://hung.vn"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "fetch",
+              "args": {
+                "url": "https://hung.vn"
+              },
+              "result": {
+                "tool": "read_url",
+                "error": "HTTPError",
+                "message": "408 Client Error: Request Timeout for url: https://api.firecrawl.dev/v1/scrape"
+              }
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "assistant_text": "Có vẻ như tôi không thể truy cập vào trang web hung.vn do lỗi thời gian chờ. Bạn có thể thử lại sau hoặc cung cấp thêm thông tin để tôi có thể hỗ trợ bạn tốt hơn!",
+          "tool_calls": [],
+          "tool_results": []
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "fetch",
+          "args": {
+            "url": "https://hung.vn"
+          },
+          "result": {
+            "tool": "read_url",
+            "error": "HTTPError",
+            "message": "408 Client Error: Request Timeout for url: https://api.firecrawl.dev/v1/scrape"
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-07-29T17:34:00"
+}

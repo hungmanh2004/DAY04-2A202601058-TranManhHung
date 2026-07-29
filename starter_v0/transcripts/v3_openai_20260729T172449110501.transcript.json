@@ -1,0 +1,281 @@
+{
+  "transcript_id": "v3_openai_20260729T172449110501",
+  "version": "v3",
+  "artifact_version": "v3+p9b24d0266809+ta71c8cf670eb",
+  "prompt_hash": "9b24d0266809e62b3e095751d5802d8ae96abba54d08cbaaf23b1f84e57fc18b",
+  "tools_hash": "a71c8cf670eb3896e0d61e8fb8cc54f66b2e7726b17c466dfbc793260d75209d",
+  "provider": "openai",
+  "turns": [
+    {
+      "user": "Tin tức startup và đầu tư công nghệ mới nhất",
+      "status": "answered",
+      "assistant_text": "### Latest News on Startups and Technology Investments\n\n- Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology. [Read more](https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html) - *oilprice.com*\n\n- SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates. [Read more](https://www.mk.co.kr/en/business/12110716) - *mk.co.kr*\n\n- Gosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields. [Read more](https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech) - *inkworldmagazine.com*\n\n- Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng. [Read more](https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng) - *axios.com*\n\n- Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts. [Read more](https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan) - *thefastmode.com*",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "lookup",
+              "args": {
+                "query": "startup technology investment",
+                "topic": "news",
+                "timeframe": "day"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "lookup",
+              "args": {
+                "query": "startup technology investment",
+                "topic": "news",
+                "timeframe": "day"
+              },
+              "result": {
+                "tool": "web_search",
+                "query": "startup technology investment",
+                "topic": "news",
+                "timeframe": "day",
+                "items": [
+                  {
+                    "title": "Defense Tech Investment Hits Record High as Arms Giants ...",
+                    "url": "https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html",
+                    "source": "oilprice.com",
+                    "summary": "Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology.\n\nNew figures from Dealroom show defence contractors including BAE Systems, Lockheed Martin and Airbus have participated in $4.1bn (£3bn) of venture capital funding rounds so far this year, the highest figure on record. [...] The figures come after several large investments by defence manufacturers in recent weeks.\n\nLockheed Martin last week pledged at least $100m for UK and European defence technology start-ups and expanded its venture investment fund from $400m to $1bn.\n\nBAE Systems has committed €50m to two European venture funds focused on defence, while Airbus has become the anchor investor in a new €500m fund backing dual-use technologies. [...] # Defense Tech Investment Hits Record High as Arms Giants Ramp Up Startup Funding\n\nBy City A.M  - Jul 28, 2026, 11:00 AM CDT",
+                    "score": 0.6972179
+                  },
+                  {
+                    "title": "Steel Industry Seeks Venture Firms That Can Create Synergy With Core Business - MK",
+                    "url": "https://www.mk.co.kr/en/business/12110716",
+                    "source": "mk.co.kr",
+                    "summary": "SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates. After establishing its CVC, SeAH Technology Investment, with a 11 billion won contribution in 2022, the group launched a blind pool fund and an ESG investment partnership one after another. [...] SeAH Group's investment strategy proved its value in its investment in SST Lab, an AI security screening technology company. Right after SeAH Technology Investment made an equity investment in SST Lab, it connected the startup with SeAH Networks, the group's IT services affiliate, to expand its sales channels.   \n  \n[Jung Ji-seong] [...] The steel industry, facing trade pressure and sluggish domestic demand, is seeking new growth through investments in Deep Tech startups. Companies are expanding beyond traditional steel-related fields such as materials and components into Deep Tech areas including artificial intelligence, robotics, biotech and mobility. The move appears aimed at securing technologies that can create synergy with steel operations while also positioning the groups to lead innovations that could eventually",
+                    "score": 0.66203266
+                  },
+                  {
+                    "title": "Epson Makes Additional Investment in Startup Gosan Tech",
+                    "url": "https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech",
+                    "source": "inkworldmagazine.com",
+                    "summary": "# Epson Makes Additional Investment in Startup Gosan Tech\n\nGosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields.\n\nJuly 28, 2026\n\nImage 20: Author Image\n\nBy: Rachel Klemovitch\n\nAssistant Editor\n\n   ♡Save\n    displays. Through its work in this field, it has developed an ink supply system, pressure control technology, and simulation technology that enable it to achieve excellent ink droplet uniformity and precision. [...] Gosan Tech is expanding its business in three areas: information technology, including OLED display fabrication and direct parts marking; the environment, with inkjet systems for perovskite solar cells (PSCs); and biomedical, including drug deposition, tissue engineering, and diagnostics. [...] During this period, Gosan Tech has achieved steady business growth such as improving the power conversion efficiency of its PSC modules, expanding production capacity for inkjet manufacturing systems used to produce those modules, and receiving more volume-production orders for the systems from new customers.\n\nThrough this additional investment, Epson will work with Gosan Tech to expand the market for inkjet-based manufacturing systems for PSC modules.",
+                    "score": 0.58721006
+                  },
+                  {
+                    "title": "Exclusive: Coursera investing $100 million in Andrew Ng's new startup",
+                    "url": "https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng",
+                    "source": "axios.com",
+                    "summary": "Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng, a pioneer in AI and Coursera's chairman and co-founder, the companies shared first with Axios.\n\nWhy it matters: The investment is one of the largest public bets yet by an established education technology company on AI-native learning, and marks Andrew Ng's latest stab at redefining how people learn using technology. [...] Driving the news:With the investment, Coursera will own roughly a third of LearnVector, and the two companies will explore commercial partnerships that combine LearnVector's AI technology with Coursera's content library and global distribution network.\n\n   LearnVector aims to build AI agents that function as personal tutors — adapting to each learner and practicing with them until they demonstrate they've mastered a concept.\n   The first LearnVector products are targeted for early 2027. [...] Hart said that Coursera is also making its own investments in AI, but says LearnVector is likely to generate unique ideas that complement its own work.",
+                    "score": 0.5837973
+                  },
+                  {
+                    "title": "KDDI, Google AI Futures Fund Launch Joint AI Startup Investment Program in Japan",
+                    "url": "https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan",
+                    "source": "thefastmode.com",
+                    "summary": "Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts, including researchers, engineers, product managers, and designers, alongside opportunities for product collaboration. [...] This joint initiative will provide selected startups with financial backing, early access to Google's advanced AI models, specialized technical support, and robust cloud and GPU infrastructure, supporting the development and enhancement of AI products. [...] We are extremely pleased to partner with Google AI Futures Fund. By combining Google's cutting-edge technology with KDDI's broad business support capabilities, we look forward to helping Japanese entrepreneurs create innovative services powered by AI.\n\nJonathan Silber, Google AI Futures Fund Co-Founder and Director",
+                    "score": 0.5837973
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "Defense Tech Investment Hits Record High as Arms Giants ...",
+                    "url": "https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html",
+                    "source": "oilprice.com",
+                    "summary": "Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology."
+                  },
+                  {
+                    "title": "Steel Industry Seeks Venture Firms That Can Create Synergy With Core Business - MK",
+                    "url": "https://www.mk.co.kr/en/business/12110716",
+                    "source": "mk.co.kr",
+                    "summary": "SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates."
+                  },
+                  {
+                    "title": "Epson Makes Additional Investment in Startup Gosan Tech",
+                    "url": "https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech",
+                    "source": "inkworldmagazine.com",
+                    "summary": "Gosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields."
+                  },
+                  {
+                    "title": "Exclusive: Coursera investing $100 million in Andrew Ng's new startup",
+                    "url": "https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng",
+                    "source": "axios.com",
+                    "summary": "Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng."
+                  },
+                  {
+                    "title": "KDDI, Google AI Futures Fund Launch Joint AI Startup Investment Program in Japan",
+                    "url": "https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan",
+                    "source": "thefastmode.com",
+                    "summary": "Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts."
+                  }
+                ],
+                "template": "sections",
+                "headline": "Latest News on Startups and Technology Investments"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "Defense Tech Investment Hits Record High as Arms Giants ...",
+                    "url": "https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html",
+                    "source": "oilprice.com",
+                    "summary": "Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology."
+                  },
+                  {
+                    "title": "Steel Industry Seeks Venture Firms That Can Create Synergy With Core Business - MK",
+                    "url": "https://www.mk.co.kr/en/business/12110716",
+                    "source": "mk.co.kr",
+                    "summary": "SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates."
+                  },
+                  {
+                    "title": "Epson Makes Additional Investment in Startup Gosan Tech",
+                    "url": "https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech",
+                    "source": "inkworldmagazine.com",
+                    "summary": "Gosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields."
+                  },
+                  {
+                    "title": "Exclusive: Coursera investing $100 million in Andrew Ng's new startup",
+                    "url": "https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng",
+                    "source": "axios.com",
+                    "summary": "Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng."
+                  },
+                  {
+                    "title": "KDDI, Google AI Futures Fund Launch Joint AI Startup Investment Program in Japan",
+                    "url": "https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan",
+                    "source": "thefastmode.com",
+                    "summary": "Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts."
+                  }
+                ],
+                "template": "sections",
+                "headline": "Latest News on Startups and Technology Investments"
+              },
+              "result": {
+                "tool": "render_digest",
+                "template": "sections",
+                "markdown": "# Latest News on Startups and Technology Investments\n\n## Tổng hợp\n- Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology. - [oilprice.com](https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html)\n- SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates. - [mk.co.kr](https://www.mk.co.kr/en/business/12110716)\n- Gosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields. - [inkworldmagazine.com](https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech)\n- Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng. - [axios.com](https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng)\n- Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts. - [thefastmode.com](https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan)\n",
+                "item_count": 5
+              }
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "assistant_text": "### Latest News on Startups and Technology Investments\n\n- Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology. [Read more](https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html) - *oilprice.com*\n\n- SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates. [Read more](https://www.mk.co.kr/en/business/12110716) - *mk.co.kr*\n\n- Gosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields. [Read more](https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech) - *inkworldmagazine.com*\n\n- Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng. [Read more](https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng) - *axios.com*\n\n- Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts. [Read more](https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan) - *thefastmode.com*",
+          "tool_calls": [],
+          "tool_results": []
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "lookup",
+          "args": {
+            "query": "startup technology investment",
+            "topic": "news",
+            "timeframe": "day"
+          },
+          "result": {
+            "tool": "web_search",
+            "query": "startup technology investment",
+            "topic": "news",
+            "timeframe": "day",
+            "items": [
+              {
+                "title": "Defense Tech Investment Hits Record High as Arms Giants ...",
+                "url": "https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html",
+                "source": "oilprice.com",
+                "summary": "Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology.\n\nNew figures from Dealroom show defence contractors including BAE Systems, Lockheed Martin and Airbus have participated in $4.1bn (£3bn) of venture capital funding rounds so far this year, the highest figure on record. [...] The figures come after several large investments by defence manufacturers in recent weeks.\n\nLockheed Martin last week pledged at least $100m for UK and European defence technology start-ups and expanded its venture investment fund from $400m to $1bn.\n\nBAE Systems has committed €50m to two European venture funds focused on defence, while Airbus has become the anchor investor in a new €500m fund backing dual-use technologies. [...] # Defense Tech Investment Hits Record High as Arms Giants Ramp Up Startup Funding\n\nBy City A.M  - Jul 28, 2026, 11:00 AM CDT",
+                "score": 0.6972179
+              },
+              {
+                "title": "Steel Industry Seeks Venture Firms That Can Create Synergy With Core Business - MK",
+                "url": "https://www.mk.co.kr/en/business/12110716",
+                "source": "mk.co.kr",
+                "summary": "SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates. After establishing its CVC, SeAH Technology Investment, with a 11 billion won contribution in 2022, the group launched a blind pool fund and an ESG investment partnership one after another. [...] SeAH Group's investment strategy proved its value in its investment in SST Lab, an AI security screening technology company. Right after SeAH Technology Investment made an equity investment in SST Lab, it connected the startup with SeAH Networks, the group's IT services affiliate, to expand its sales channels.   \n  \n[Jung Ji-seong] [...] The steel industry, facing trade pressure and sluggish domestic demand, is seeking new growth through investments in Deep Tech startups. Companies are expanding beyond traditional steel-related fields such as materials and components into Deep Tech areas including artificial intelligence, robotics, biotech and mobility. The move appears aimed at securing technologies that can create synergy with steel operations while also positioning the groups to lead innovations that could eventually",
+                "score": 0.66203266
+              },
+              {
+                "title": "Epson Makes Additional Investment in Startup Gosan Tech",
+                "url": "https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech",
+                "source": "inkworldmagazine.com",
+                "summary": "# Epson Makes Additional Investment in Startup Gosan Tech\n\nGosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields.\n\nJuly 28, 2026\n\nImage 20: Author Image\n\nBy: Rachel Klemovitch\n\nAssistant Editor\n\n   ♡Save\n    displays. Through its work in this field, it has developed an ink supply system, pressure control technology, and simulation technology that enable it to achieve excellent ink droplet uniformity and precision. [...] Gosan Tech is expanding its business in three areas: information technology, including OLED display fabrication and direct parts marking; the environment, with inkjet systems for perovskite solar cells (PSCs); and biomedical, including drug deposition, tissue engineering, and diagnostics. [...] During this period, Gosan Tech has achieved steady business growth such as improving the power conversion efficiency of its PSC modules, expanding production capacity for inkjet manufacturing systems used to produce those modules, and receiving more volume-production orders for the systems from new customers.\n\nThrough this additional investment, Epson will work with Gosan Tech to expand the market for inkjet-based manufacturing systems for PSC modules.",
+                "score": 0.58721006
+              },
+              {
+                "title": "Exclusive: Coursera investing $100 million in Andrew Ng's new startup",
+                "url": "https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng",
+                "source": "axios.com",
+                "summary": "Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng, a pioneer in AI and Coursera's chairman and co-founder, the companies shared first with Axios.\n\nWhy it matters: The investment is one of the largest public bets yet by an established education technology company on AI-native learning, and marks Andrew Ng's latest stab at redefining how people learn using technology. [...] Driving the news:With the investment, Coursera will own roughly a third of LearnVector, and the two companies will explore commercial partnerships that combine LearnVector's AI technology with Coursera's content library and global distribution network.\n\n   LearnVector aims to build AI agents that function as personal tutors — adapting to each learner and practicing with them until they demonstrate they've mastered a concept.\n   The first LearnVector products are targeted for early 2027. [...] Hart said that Coursera is also making its own investments in AI, but says LearnVector is likely to generate unique ideas that complement its own work.",
+                "score": 0.5837973
+              },
+              {
+                "title": "KDDI, Google AI Futures Fund Launch Joint AI Startup Investment Program in Japan",
+                "url": "https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan",
+                "source": "thefastmode.com",
+                "summary": "Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts, including researchers, engineers, product managers, and designers, alongside opportunities for product collaboration. [...] This joint initiative will provide selected startups with financial backing, early access to Google's advanced AI models, specialized technical support, and robust cloud and GPU infrastructure, supporting the development and enhancement of AI products. [...] We are extremely pleased to partner with Google AI Futures Fund. By combining Google's cutting-edge technology with KDDI's broad business support capabilities, we look forward to helping Japanese entrepreneurs create innovative services powered by AI.\n\nJonathan Silber, Google AI Futures Fund Co-Founder and Director",
+                "score": 0.5837973
+              }
+            ]
+          }
+        },
+        {
+          "tool": "format",
+          "args": {
+            "items": [
+              {
+                "title": "Defense Tech Investment Hits Record High as Arms Giants ...",
+                "url": "https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html",
+                "source": "oilprice.com",
+                "summary": "Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology."
+              },
+              {
+                "title": "Steel Industry Seeks Venture Firms That Can Create Synergy With Core Business - MK",
+                "url": "https://www.mk.co.kr/en/business/12110716",
+                "source": "mk.co.kr",
+                "summary": "SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates."
+              },
+              {
+                "title": "Epson Makes Additional Investment in Startup Gosan Tech",
+                "url": "https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech",
+                "source": "inkworldmagazine.com",
+                "summary": "Gosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields."
+              },
+              {
+                "title": "Exclusive: Coursera investing $100 million in Andrew Ng's new startup",
+                "url": "https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng",
+                "source": "axios.com",
+                "summary": "Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng."
+              },
+              {
+                "title": "KDDI, Google AI Futures Fund Launch Joint AI Startup Investment Program in Japan",
+                "url": "https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan",
+                "source": "thefastmode.com",
+                "summary": "Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts."
+              }
+            ],
+            "template": "sections",
+            "headline": "Latest News on Startups and Technology Investments"
+          },
+          "result": {
+            "tool": "render_digest",
+            "template": "sections",
+            "markdown": "# Latest News on Startups and Technology Investments\n\n## Tổng hợp\n- Investment in defence tech start-ups has reached a record high this year as the world’s biggest arms companies step up spending on new military technology. - [oilprice.com](https://oilprice.com/Energy/Energy-General/Defense-Tech-Investment-Hits-Record-High-as-Arms-Giants-Ramp-Up-Startup-Funding.html)\n- SeAH Group is focusing on a practical approach that links investment in promising startups directly to profits at its affiliates. - [mk.co.kr](https://www.mk.co.kr/en/business/12110716)\n- Gosan Tech is a South Korean startup with inkjet technology that can be used in a variety of industrial fields. - [inkworldmagazine.com](https://www.inkworldmagazine.com/breaking-news/epson-makes-additional-investment-in-startup-gosan-tech)\n- Coursera is putting $100 million into LearnVector, a new AI education company founded by Andrew Ng. - [axios.com](https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng)\n- Startups will receive hands-on technical and business guidance from a dedicated network of Google and KDDI experts. - [thefastmode.com](https://www.thefastmode.com/technology-solutions/49881-kddi-google-ai-futures-fund-launch-joint-ai-startup-investment-program-in-japan)\n",
+            "item_count": 5
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-07-29T17:24:49"
+}

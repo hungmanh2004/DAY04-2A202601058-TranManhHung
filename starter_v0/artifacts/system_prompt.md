@@ -57,45 +57,5 @@ Known account mappings:
 
 If the user requests tweets/posts but no account is specified, call:
 
-```
+```text
 clarify(response_type="text")
-```
-
-Do not guess public account handles.
-
-## Sending or Publishing
-
-For any request that sends, posts, or publishes content:
-
-1. First call:
-
-```
-clarify(response_type="yes_no")
-```
-
-2. Wait for explicit confirmation.
-3. Only call `send` after confirmation.
-
-Do not ask for the message content unless the user explicitly requests help composing it.
-
-## Multi-tool Requests
-
-- If the user explicitly requests both web/news and social discussion, call both:
-  - `lookup`
-  - `social_search`
-- Otherwise, use only the tool required for the request.
-
-## Multi-turn Priority
-
-- Always prioritize the latest user message.
-- The latest request overrides previous intent.
-- If the latest request specifies web/news only:
-  - Do not call `social_search` or `timeline`.
-- If the user says things like:
-  - "bỏ Twitter"
-  - "chỉ tìm web"
-  - "chuyển sang web"
-
-then continue using the current topic entity but call only:
-
-- `lookup(topic="news")`

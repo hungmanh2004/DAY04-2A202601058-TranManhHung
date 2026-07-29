@@ -69,7 +69,7 @@ Preflight chỉ kiểm tra model provider có trả structured tool call. Nó kh
 | Optional built-ins (`policy`, `papers`, `paper_text`, `send`) | Chỉ khi demo/dùng | Fail ở đây không chặn core; trong eval để Telegram creds unset. |
 | Extension suite | Không | Chỉ chạy khi team chọn dùng optional built-ins. |
 
-Optional quicktest fail không chặn core nếu tool không xuất hiện trong base/group/demo. Tuy nhiên, declaration còn trong `tools.yaml` vẫn được gửi cho model; gọi nhầm optional tool vẫn là lỗi routing core.
+Optional quicktest fail không chặn core nếu tool không xuất hiện trong base/group/demo. Tuy nhiên, declaration còn trong `tools.yaml` vẫn được gửi cho model; gọi nhầm optional tool vẫn là lỗi routing core. 
 
 Nếu cần strict isolation, bỏ declaration optional không dùng khỏi `tools.yaml` và mention tương ứng trong prompt; giữ implementation/registry, và không chạy extension cho đến khi bật lại.
 

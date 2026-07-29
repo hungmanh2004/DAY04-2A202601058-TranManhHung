@@ -1,5 +1,29 @@
 # Day 04 Lab v2 — Research Agent Tool Eval
 
+## Thành viên và phân công công việc
+
+| STT | Thành viên | Mã học viên | Vai trò | Nhiệm vụ cụ thể | Sản phẩm bàn giao | Kiểm thử và review | Tỷ trọng |
+|:---:|---|---|---|---|---|---|:---:|
+| 1 | Hồ Trọng Hảo | 2A202601358 | Prompt Engineering & Tool Routing | Phân tích lỗi `wrong_tool`, `missing_info`, `out_of_scope` từ baseline; xây dựng giả thuyết cải tiến; chỉnh `artifacts/system_prompt.md`; thực hiện vòng tối ưu `v1`; viết 2 single-turn case và 1 multi-turn case. | Prompt phiên bản `v1`; run JSON `v1`; 3 eval case; nội dung phân tích routing trong `REPORT.md`; một dòng kết quả `v1` trong `version_log.csv`. | Review tool mới của Trương Đan Vi; xác nhận tên tool, mô tả, schema và quy tắc routing đồng bộ. | 25% |
+| 2 | Trương Đan Vi | 2A202601178 | Tool Development & Integration | Thiết kế và lập trình ít nhất 1 tool mới; viết `TOOL.md`; đăng ký tool trong `tools/__init__.py`; khai báo schema trong `artifacts/tools.yaml`; smoke-test tool; thực hiện vòng tối ưu `v2`; viết 1 single-turn case và 1 multi-turn case. | Source code tool; `TOOL.md`; tool declaration; kết quả smoke test; run JSON `v2`; 2 eval case; một dòng kết quả `v2` trong `version_log.csv`. | Review prompt `v1` của Hồ Trọng Hảo; kiểm tra thay đổi chỉ dựa trên evidence và không làm sai tool schema. | 25% |
+| 3 | Trần Mạnh Hùng | 2A202601058 | Evaluation, Data & Versioning | Cấu hình provider và môi trường; chạy preflight; chạy baseline `v0`; đọc và parse run JSON thành CSV; tổng hợp metric và failure; quản lý `artifact_version`, hash và `version_log.csv`; viết 1 single-turn case và 1 multi-turn case. | Preflight thành công; run JSON `v0`; bảng CSV phân tích baseline; bảng so sánh metric `v0`–`v3`; 2 eval case; phần evidence và metric trong `REPORT.md`. | Review run `v2` và tool result của Trương Đan Vi; kiểm tra `provider_error_cases = 0` và `measured_cases = total_cases`. | 25% |
+| 4 | Tạ Thị Thu Huyền | 2A202601782 | UI, Deployment & Demo | Phát triển UI tái sử dụng `run_model_tool_loop`; hiển thị request, response, tool trace, args, result/error và artifact version; lưu transcript; thực hiện vòng tối ưu `v3`; viết 1 single-turn case và 2 multi-turn case; chuẩn bị deploy và demo. | `app.py`; UI chạy được; transcript JSON; run JSON `v3`; 3 eval case; URL/demo guide; phần UI, demo và kết luận trong `REPORT.md`; một dòng kết quả `v3` trong `version_log.csv`. | Review dữ liệu và metric của Trần Mạnh Hùng; chạy end-to-end test trên UI và đối chiếu trace với run JSON. | 25% |
+
+### Tổng hợp phân bổ
+
+| Hạng mục của bài lab | Người phụ trách chính | Người review | Tiêu chí hoàn thành |
+|---|---|---|---|
+| Provider, preflight và baseline `v0` | Trần Mạnh Hùng | Tạ Thị Thu Huyền | Provider hoạt động; 20/20 case được đo; không có provider error. |
+| Tối ưu prompt và routing `v1` | Hồ Trọng Hảo | Trương Đan Vi | Có giả thuyết, thay đổi artifact, run JSON và metric trước/sau. |
+| Phát triển tool mới và tối ưu `v2` | Trương Đan Vi | Hồ Trọng Hảo | Tool có code, tài liệu, đăng ký, schema và smoke test thành công. |
+| UI, tối ưu `v3` và deployment | Tạ Thị Thu Huyền | Trần Mạnh Hùng | UI hiển thị đầy đủ response/trace/version, lưu transcript và có thể demo. |
+| 10 group eval case | Cả nhóm | Review chéo | Đúng 5 single-turn và 5 multi-turn; mỗi case có đủ schema bắt buộc. |
+| Version log và phân tích metric | Trần Mạnh Hùng | Tạ Thị Thu Huyền | Ghi đủ `v0`–`v3`, hash, lý do, giả thuyết, metric và run file. |
+| Báo cáo cuối và evidence | Cả nhóm theo phần được giao | Cả nhóm | Mọi kết luận trong `REPORT.md` có run JSON, transcript hoặc tool result làm bằng chứng. |
+| Demo và kiểm thử bản nộp | Tạ Thị Thu Huyền | Cả nhóm | Scenario demo chạy ổn định; link, secrets và deliverable được kiểm tra trước khi nộp. |
+
+Tổng số eval case được chia đều theo khối lượng: Hồ Trọng Hảo 3 case, Trương Đan Vi 2 case, Trần Mạnh Hùng 2 case và Tạ Thị Thu Huyền 3 case. Hai thành viên nhận 2 case đảm nhiệm phần tool integration và baseline/versioning; hai thành viên nhận 3 case đảm nhiệm phần prompt và UI. Vì vậy, tổng tỷ trọng công việc của mỗi thành viên được quy đổi ở mức **25%**.
+
 ## Brief
 
 Trong lab này, nhóm build một research agent nhỏ nhưng chạy thật. Agent nhận request của user, chọn tool, truyền arguments, chạy tool thật, lưu full JSON log, rồi dùng log đó để tối ưu prompt/tool declaration qua nhiều version.

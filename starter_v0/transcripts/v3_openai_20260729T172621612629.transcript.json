@@ -1,0 +1,628 @@
+{
+  "transcript_id": "v3_openai_20260729T172621612629",
+  "version": "v3",
+  "artifact_version": "v3+p9b24d0266809+ta71c8cf670eb",
+  "prompt_hash": "9b24d0266809e62b3e095751d5802d8ae96abba54d08cbaaf23b1f84e57fc18b",
+  "tools_hash": "a71c8cf670eb3896e0d61e8fb8cc54f66b2e7726b17c466dfbc793260d75209d",
+  "provider": "openai",
+  "turns": [
+    {
+      "user": "Tóm tắt bài báo mới nhất của BBC",
+      "status": "answered",
+      "assistant_text": "Here is a summary of the latest news from BBC:\n\n### Latest News from BBC\n\n- **[Trump administration bans new Chinese humanoid robots](https://www.bbc.com/news/articles/cp9e2ex3ekyo)**: The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels.\n\n- **[Japan earthquake kills at least 13 as rescuers race to find survivors](https://www.bbc.com/news/articles/cgewg24qgnjo)**: A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall.\n\n- **[Saudi Arabia joins US in strikes on Iran-backed militias in Iraq](https://www.bbc.com/news/articles/c70g6y24d76o)**: Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces.\n\n- **[Burnham invites Tories and Lib Dems to talks about social care](https://www.bbc.com/news/articles/c1k1vgx08gko)**: Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue.\n\n- **[Report on Jewish diaspora finds biggest rise in antisemitism in UK](https://www.bbc.com/news/articles/c4gd240eelmo)**: A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025.",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "lookup",
+              "args": {
+                "query": "BBC",
+                "topic": "news",
+                "timeframe": "day"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "lookup",
+              "args": {
+                "query": "BBC",
+                "topic": "news",
+                "timeframe": "day"
+              },
+              "result": {
+                "tool": "web_search",
+                "query": "BBC",
+                "topic": "news",
+                "timeframe": "day",
+                "items": [
+                  {
+                    "title": "Trump administration bans new Chinese humanoid robots",
+                    "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                    "source": "bbc.com",
+                    "summary": "CXMT logo and computer motherboard are seen in this illustration.\n\n## Chinese chipmaker shares surge nearly 470% in blockbuster stock market debut\n\nThe company's shares soared by nearly 470% in its market debut, as the AI boom drives chip demand.\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking. [...] FCC chairman Brendan Carr said the agency was doing its part \"to secure America's critical supply chains\".\n\nThe BBC has contacted the Chinese embassy in Washington for comment.\n\nChinese technology companies have rapidly developed humanoid robots to be used in settings including factories and homes.\n\nThe have also been quick to market their machines to businesses and the public ahead of US humanoid robot rivals like Elon Musk's Tesla and Boston Dynamics.",
+                    "score": 0.3082532
+                  },
+                  {
+                    "title": "Japan earthquake: People missing in collapsed mall and ...",
+                    "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                    "source": "bbc.com",
+                    "summary": "## Aid agency gives £250k to Venezuela relief efforts\n\nThe group has been monitoring the country since two earthquakes struck last month.\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking. [...] A person in an orange high-vis overall and a white dog walk into the collapsed rubble of an earthquake.\n\n## Crew honoured by Venezuela president after quake\n\nThree Essex firefighters and their rescue dog Bailey are given medals before flying home.\n\nLang stands in front of a pile of bricks, concrete and rubble  He wears a dark top with UK Fire and Rescue ISAR orange badge.\n\n## Fire crew tell of Venezuela earthquake 'carnage' [...] The quake hit inland on Kyushu island at 16:27 local time (07:27 GMT), with about 300,000 people being told to move to evacuation shelters. There was a brief tsunami warning that was lifted within the hour.\n\nEmergency services said \"many people\" were trapped inside the Aeon Mall in the Kumamoto prefecture.\n\nIn the town of Kashima, \"a shopping complex's second floor collapsed, leaving many people trapped inside,\" the fire department said in a statement.",
+                    "score": 0.28037047
+                  },
+                  {
+                    "title": "Iran launches 'attempted surprise attack' on American forces in Middle East, US military says",
+                    "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                    "source": "bbc.com",
+                    "summary": "## 'I fear for wee families' - home heating oil jumps £100 in three weeks\n\nThe Consumer Council for Northern Ireland says the price rise is in direct response to the US-Iran conflict.\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking.",
+                    "score": 0.2636911
+                  },
+                  {
+                    "title": "Burnham to hold social care talks with Tories and Lib Dems",
+                    "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                    "source": "bbc.com",
+                    "summary": "## Burnham has no scope to increase borrowing, think tank warns\n\nThe Prime Minister has announced a series of cost-of-living measure since taking office but is facing questions about how he will fund them.\n\nZack Polanski\n\n## Reform UK reports Zack Polanski to police over guillotine T-shirt post\n\nThe post included a photo of a man wearing a top featuring the name \"Nigel\" alongside an image of a guillotine.\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language [...] A person is being pushed in a wheelchair. We can't see anyone's face. The person in the wheelchair is wearing blue jeans and a pink jacket. It looks like one of her trainers has become untied. Pushing them, is a person wearing dark shoes and dark jeans.\n\n## 'No choice' but to approve £1.8m-a-year disability care cuts\n\nChanges include a £10 daily rate for council-arranged transport, which had previously been free.\n\nAmelia Dimoldenberg wearing a T-shirt in a studio with orange curtains [...] Copyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking.",
+                    "score": 0.2545835
+                  },
+                  {
+                    "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                    "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                    "source": "bbc.com",
+                    "summary": "## Extra £250m to boost Jewish community safety\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking. [...] Whilst countries differ in their approaches to tackling antisemitism – from toughening laws to improving education – they also identify common experiences, with near universal concern about the role of social media and artificial intelligence.\n\n\"Violent antisemitic attacks don't just start with violence,\" Marina Rosenberg of the US-based Anti-Defamation League, one of the organisations behind the report, told the BBC, adding that they often \"start with words on social media\". [...] A spokesperson for the Board of Deputies of British Jews told the BBC it was urging the government to deliver on measures to \"strengthen Jewish community security, tackle antisemitism in schools, universities and public life, and ensure social media companies are held accountable for the spread of anti-Jewish hatred\".\n\nAn independent review on antisemitism in schools and colleges in England is due to report to the government in the autumn.",
+                    "score": 0.2495711
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo"
+              }
+            },
+            {
+              "name": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/cgewg24qgnjo"
+              }
+            },
+            {
+              "name": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/c70g6y24d76o"
+              }
+            },
+            {
+              "name": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/c1k1vgx08gko"
+              }
+            },
+            {
+              "name": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/c4gd240eelmo"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo"
+              },
+              "result": {
+                "tool": "read_url",
+                "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                "items": [
+                  {
+                    "title": "Trump administration bans new Chinese humanoid robots",
+                    "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                    "source": "bbc.com",
+                    "summary": "[Skip to content](https://www.bbc.com/news/articles/cp9e2ex3ekyo#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Trump administration bans new Chinese humanoid robots\n\n5 hours ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nOsmond ChiaBusiness reporter\n\n![VCG via Getty Images A row of humanoid robots are on display after rolling off the production line at a production facility in China](https://ichef.bbci.co.uk/news/480/cpsprodpb/3b8e/live/23eaf6d0-8ade-11f1-b889-f97dd2fdd738.jpg.webp)VCG via Getty Images\n\nChina is the biggest maker of humanoid robots in the world\n\nThe Trump administration on Tuesday announced a ban on new foreign-made humanoid robot imports to the US over \"unacceptable risks\" to America's national security.\n\nThe move applies to advanced robots - including humanoid and four-legged machines. Many of them are made in China, which is competing with the US to develop robotics and artificial intelligence (AI).\n\nThe Federal Communications Commission (FCC) also banned imports of power inverters - devices used in data centres and solar panels - which it said could also pose a risk to the US economy.\n\nThe Chinese embassy in Washington said Beijing has long opposed the US' \"politicising\" of trade issues and sanctions based on \"groundless pretexts\".\n\nFCC chairman Brendan Carr said the agency was doing its part \"to secure America's critical supply chains\".\n\nThe FCC has added the items to its Covered List - a register of goods and services that are deemed a risk to US national security.\n\nThe ban applies to new foreign-produced advanced robotic devices and power inverters and does not prevent the sale or import of any existing models that had been previously authorised by the FCC.\n\nThe FCC cited concerns that the use of foreign-made inverters could allow overseas firms to turn them off, steal data, facilitate remote access and surveillance by \"foreign government actors, or be otherwise exploited through a cyberattack\".\n\nIt added that the use of robots made outside the US could allow \"malign actors to surveil Americans, enhance the capabilities of foreign intelligence services, or to remotely commandeer the robots\".\n\nThe Chinese embassy in Washington also said Beijing will \"take all necessary measures\" in response to any moves that harm its interests, urging all countries to work together to develop AI \"for the positive and for good\".\n\nIt called on the US to \"abandon its hegemonic mindset, and stop smearing Chinese companies and threatening them with sanctions\".\n\nThe BBC has contacted major Chinese robot manufacturers Unitree, UBTech and AgiBot for comment.\n\n[**Could humanoid robots be heading for the battlefield?**](https://www.bbc.com/news/articles/cedpxwe26l1o)\n\n[**Robots available for rent: But what can they do?**](https://www.bbc.com/news/articles/c4gymkg9lr2o)\n\nChina's exports have come under intense scrutiny by the US as the Trump administration attempts to address trade imbalances with the world's second largest economy.\n\nDespite being the world's biggest exporter of electric vehicles, China has been effectively shut out of the American market by a steep tariff.\n\nWashington has also blocked the sale of cutting-edge US semiconductors to China in a bid to protect national security, slow Beijing's military modernisation and maintain America's lead in AI.\n\nUS Treasury Secretary Scott Bessent has also warned that Chinese AI firms could face sanctions [over allegations that they have stolen American intellectual property](https://www.bbc.com/news/articles/c5ye2gyz0x4o).\n\nIn response the Chinese government has said its country's development of AI was \"the result "
+                  }
+                ]
+              }
+            },
+            {
+              "tool": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/cgewg24qgnjo"
+              },
+              "result": {
+                "tool": "read_url",
+                "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                "items": [
+                  {
+                    "title": "Japan earthquake kills at least 13 as rescuers race to find survivors",
+                    "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                    "source": "bbc.com",
+                    "summary": "[Skip to content](https://www.bbc.com/news/articles/cgewg24qgnjo#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Japan earthquake kills at least 13 as rescuers race to find survivors\n\n4 hours ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nChie Kobayashi,Japan,\n\nOlivia Irelandand\n\nJoel Guinto\n\n![Reuters A birds-eye view of Aeon Mall with broken windows and debris in the carpark ](https://ichef.bbci.co.uk/news/480/cpsprodpb/21e0/live/194fd350-8a73-11f1-b2ab-0dd01740f9f6.jpg.webp)Reuters\n\nThe fire department said the second floor of the mall collapsed, \"leaving many people trapped inside\"\n\nThe death toll from a powerful earthquake in south-west Japan has risen to 13, as rescue workers race to find more survivors from underneath the rubble.\n\nThe magnitude 6.8 quake struck Kumamoto prefecture late on Tuesday, damaging roads and buildings, shutting rail networks, and forcing thousands to evacuate to shelters.\n\nThree of the fatalities are from the Aeon Mall in Kashima, where a portion of the second floor collapsed, the fire department said.\n\nPrime Minister Sanae Takaichi gave her condolences to those who had died and thanked emergency services for their continued efforts.\n\n![Map of Kyushu, Japan, showing the reported intensity of the earthquake shaking. Shading ranges from weak (very light pink) to strong (dark red), with the strongest shaking concentrated around the marked epicentre in central Kyushu near Kumamoto.](https://ichef.bbci.co.uk/news/480/cpsprodpb/eb27/live/25ba1cb0-8a8a-11f1-b2ab-0dd01740f9f6.png.webp)\n\n\"It's a race against time,\" Takaichi said in an update on Wednesday morning.\n\nThe Japan Meteorological Agency (JMA) measured the earthquake magnitude at 7.1 and the US Geological Survey later placed it at 6.8. Quake magnitude figures are often updated as seismologists obtain and analyse new data.\n\nThe quake's shallow epicentre - with a depth of 10 km (six miles) - was about 20km south of Kumamoto city.\n\nIn nearby Kashima, the fire department said the Aeon shopping mall's \"second floor collapsed\".\n\nFootage of the shopping centre shows white smoke rising from the building, as people run into the carpark. Large parts of the mall's exterior have been blown off, exposing the steel beams underneath.\n\nEight people have been rescued from the mall, AFP news agency reported.\n\nIt is unclear how many more are trapped, but local broadcaster NHK reported that the number is \"lower\" than initial reports of 20 to 30.\n\nAeon Mall is a popular nationwide chain that operates about 160 centres across Japan. It holds department stores, boutiques, pharmacies and food courts.\n\nElsewhere, footage aired by NHK showed cracked roads and bridges and several buildings on fire. Train services were suspended and electricity cut off for thousands of homes.\n\n![Reuters An aerial view shows a collapsed bridge due to an earthquake in Yatsushiro City, Kumamoto prefecture, south-western Japan. Photo: 28 July 2026](https://ichef.bbci.co.uk/news/480/cpsprodpb/ef2e/live/6ccd9760-8a91-11f1-b8ee-9b3c26ad07bb.jpg.webp)Reuters\n\nA bridge in the nearby Yatsushiro City partially collapsed after Tuesday's tremor\n\nFelix Umland, a German photography student, was on the 13th floor of a hotel in Kagoshima, about 175km (109 miles) from the quake's epicentre.\n\n\"I just heard glasses flying in the kitchen and everything in the kitchen started breaking. There's not much you can do, it's a pretty hopeless situation. You're looking around waiting for it to stop,\" he told BBC's Newshour programme.\n\n\"In Japan the buildings are built to move with the earth but it feels like the building beneath you turns into liquid. It's "
+                  }
+                ]
+              }
+            },
+            {
+              "tool": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/c70g6y24d76o"
+              },
+              "result": {
+                "tool": "read_url",
+                "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                "items": [
+                  {
+                    "title": "Saudi Arabia joins US in strikes on Iran-backed militias in Iraq",
+                    "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                    "source": "bbc.com",
+                    "summary": "edigitalsurvey.com\n\n# edigitalsurvey.com is blocked\n\nThis page has been blocked by an extension\n\n- Try disabling your extensions.\n\nERR\\_BLOCKED\\_BY\\_CLIENT\n\nReload\n\n\nThis page has been blocked by an extension\n\n![](<Base64-Image-Removed>)![](<Base64-Image-Removed>)\n\n[Skip to content](https://www.bbc.com/news/articles/c70g6y24d76o#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Saudi Arabia joins US in strikes on Iran-backed militias in Iraq\n\n23 minutes ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nDavid Gritten\n\n![AFP Iraqi security forces and emergency personnel work at the site of a US-Saudi air strike north of Muqdadiyah district, in Iraq's Dayala province (29 July 2026)](https://ichef.bbci.co.uk/news/480/cpsprodpb/0514/live/6249cdc0-8b29-11f1-841c-ef08db9db338.jpg.webp)AFP\n\nIraqi security and emergency personnel work at the scene of a strike in Muqdadiyah, Diyala province\n\nSaudi Arabia and the US have carried out strikes against Iran-backed militias in Iraq, in a potential escalation of the Middle East conflict.\n\nUS Central Command (Centcom) said the strikes were against \"Iran-aligned terrorists that the Islamic Revolutionary Guard Corps (IRGC) directed to attack US forces and Saudi energy infrastructure\".\n\nIraq's paramilitary Popular Mobilisation Forces (PMF), which is dominated by Iran-backed Shia militias, said at least 20 of its members had been killed in US-Saudi strikes on its bases.\n\nIt came hours after Centcom said Iran had launched missiles at US forces in the Middle East in an \"attempted surprise attack\", ending a lull in hostilities.\n\nThe US said the Iranian attack occurred at 17:45 EDT (21:45 GMT) on Tuesday, with all missiles \"successfully intercepted\".\n\nThe IRGC said the missiles had targeted a US air base and a command centre in Jordan \"in response to the acts of aggression of the American child-killing army\".\n\nIt also said that naval forces had struck three oil tankers in the Strait of Hormuz after they \"ignored warnings\" and sailed along what it described as an \"unsafe and illegal route\" through the vital Gulf waterway.\n\nCentcom said US and Saudi fighter jets had struck \"multiple terrorist logistics and weapons sites across eastern Iraq in a strong response to over 30 IRGC-directed aerial drone attacks in the last 72 hours\".\n\nIt called the drone attacks \"unwarranted\" and added that they had failed.\n\n\"The IRGC and its terrorist proxies must cease these attacks to avoid further U.S. military response,\" the Centcom statement said.\n\nA spokesman for the Saudi defence ministry, Maj-Gen Turki al-Maliki, also accused \"Iran-backed terrorist militias\" of launching drones from Iraqi territory at oil facilities in the Eastern and Riyadh regions on Monday and Tuesday.\n\nHe said Saudi Arabia, under its \"right to self-defence\", had responded by conducting strikes \"against specific targets belonging to those militias\".\n\n\"The Kingdom of Saudi Arabia reiterates that it does not seek escalation but will respond decisively to any aggression directed against it,\" he added.\n\nThe PMF said in a statement on Wednesday morning that at least 20 of its fighters had been killed and 32 others wounded in US-Saudi strikes on a number of its headquarters in the provinces of Baghdad, Wasit, Nineveh, Basra, Kirkuk, Karbala and Diyala.\n\nAn official told AFP news agency that the strikes in Nineveh, in the north, and in Diyala, in the centre, were the deadliest.\n\nThe PMF condemned what it called the \"the treacherous terrorist attacks\", saying they were \"an extremely serious escalation and a violation of Iraq's sovereignty, targeting its official security institutions\".\n\nThe PMF is a"
+                  }
+                ]
+              }
+            },
+            {
+              "tool": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/c1k1vgx08gko"
+              },
+              "result": {
+                "tool": "read_url",
+                "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                "items": [
+                  {
+                    "title": "Burnham invites Tories and Lib Dems to talks about social care",
+                    "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                    "source": "bbc.com",
+                    "summary": "[Skip to content](https://www.bbc.com/news/articles/c1k1vgx08gko#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Burnham invites Tories and Lib Dems to social care talks\n\n2 hours ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nJoshua Nevett,Political reporterand\n\nAlison Holt,Social affairs editor\n\n![EPA British Prime Minister Andy Burnham looks on during a visit to HM Naval Base with Ukraine's President Volodymyr Zelensky in Portsmouth, Britain, 27 July 2026.](https://ichef.bbci.co.uk/news/480/cpsprodpb/6c40/live/1ded3950-8aac-11f1-951f-a70d41b77a63.jpg.webp)EPA\n\nAndy Burnham has invited the leaders of the Conservatives and the Liberal Democrats for talks on reforming social care in England.\n\nThe prime minister wants to meet Kemi Badenoch and Sir Ed Davey on Wednesday, when he is expected to give a speech saying that finding cross-party common ground will be key to the reform.\n\nLiberal Dem leader Sir Ed said he would attend remotely but Tory leader Badenoch cannot be there and is sending shadow health secretary Stuart Andrew instead.\n\nA Conservative source criticised the short notice invitation, suggesting: \"It's almost like it's only being done for show.\"\n\nBurnham did not invite the leaders of Reform UK or the Green Party of England and Wales.\n\nLast week the prime minister told the BBC the NHS would \"collapse\" if social care was not reformed, saying he would not want to leave office without bringing in \"substantial change\" to the system.\n\nThe prime minister said he would put \"whatever political capital\" he had \"into fixing broken social care\" but did not put a timeline on changes.\n\nBurnham first proposed a universal system of social care in England in 2009 when he was health secretary under former Prime Minister Gordon Brown.\n\nHe suggested a compulsory levy to fund the system and Brown's government also floated the idea of allowing people to defer the payment until after they died, leading to the Tories branding it a \"death tax\".\n\nIn his speech on Wednesday, Burnham is not expected to set out detailed plans for a new system of social care in England.\n\nBut the BBC has been told he will announce he is speeding up the Casey Commission, an independent review led by Baroness Louise Casey which will draw up recommendations to deliver a National Care Service.\n\nAt the speech, he will be joined by Health Secretary Yvette Cooper. Baroness Casey herself will also be there to launch a consultation that will give the public a chance to share their views on social care.\n\nSpeaking ahead of his speech, Burnham said it was \"time to draw a line under people playing politics\" with social care.\n\n\"Last week I said we needed a different kind of politics: problem-solving, not point-scoring,\" he said.\n\n\"Nowhere is that more urgent than social care. For decades, governments have kicked this issue down the road because they've seen it as too risky, too difficult, and too complicated.\n\n\"Politicians might have different views but I'm serious about fixing this issue and to do that, we have to find common ground and listen to others to find a way forward.\"\n\n![PA Media A close-up shot of the hands of an elderly woman. She has them folded on her lap, neatly trimmed and without nail varnish. She is wearing cream linen trousers.](https://ichef.bbci.co.uk/news/480/cpsprodpb/6a7d/live/8859ac30-8ac3-11f1-801b-9163afadd44a.jpg.webp)PA Media\n\nBurnham is expected to announce he is speeding up the Casey Commission\n\nLast week Badenoch wrote to the prime minister saying he should rule out tax rises or increased borrowing to fund social care reform.\n\nA Conservative spokesman said Andrew would attend in Baden"
+                  }
+                ]
+              }
+            },
+            {
+              "tool": "fetch",
+              "args": {
+                "url": "https://www.bbc.com/news/articles/c4gd240eelmo"
+              },
+              "result": {
+                "tool": "read_url",
+                "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                "items": [
+                  {
+                    "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                    "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                    "source": "bbc.com",
+                    "summary": "[Skip to content](https://www.bbc.com/news/articles/c4gd240eelmo#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Report on Jewish diaspora finds biggest rise in antisemitism in UK\n\n2 hours ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nJudith Moritz,Special correspondentand\n\nDaniel Wittenberg,Senior producer\n\n![Christopher Furlong/Getty Images Three men wearing Jewish skullcaps - known as a kippahs - embrace in grief on the street after the attack](https://ichef.bbci.co.uk/news/480/cpsprodpb/e549/live/a967d9c0-8ac2-11f1-b95c-97479b8cd0d1.jpg.webp)Christopher Furlong/Getty Images\n\nTwo Jewish men were killed on 2 October 2025 during an attack on Heaton Park Synagogue in Manchester\n\nThe UK recorded the biggest rise in antisemitic incidents last year of any country with a major Jewish population outside Israel, according to a new report.\n\nPublished by the [J7 Large Communities' Task Force Against Antisemitism](https://34d0dc30-7136-4c4b-bee4-d93d1c3c11bd.usrfiles.com/ugd/34d0dc_df70ed62a9ee42a99636df79620a9da4.pdf), the report also found that 2025 had been the deadliest year for Jews living outside Israel in more than three decades.\n\nThe task force is a group of organisations representing the seven largest Jewish diaspora communities.\n\nIt found that antisemitism in Argentina, Australia, Canada, France, Germany, the UK and the US – which together are home to more than 90% of the world's Jewish population outside Israel – remained at record levels.\n\nReported antisemitic incidents across the seven countries have risen by 136% since 2022, the year before the Hamas attacks on southern Israel and the start of the war in Gaza, while violent incidents have risen by 97%.\n\nThe UK was one of only three countries where reported antisemitic incidents increased in 2025, alongside Argentina and Germany. Incidents recorded in the UK rose by 5% compared with the previous year – the largest increase among the seven countries.\n\nAlthough reported incidents fell in 2025 in the US, Australia, Canada and France compared with 2024, every country remained significantly above levels before 7 October 2023.\n\nIn 2025, 20 people were killed in antisemitic attacks, the highest annual death toll since the bombing of a Jewish community centre in the Argentinian capital Buenos Aires in 1994.\n\n![AFP via Getty Images A large arched building in the background says \"Bondi Pavilion\". In the foreground, a large collection of tributes - made of of flowers, Israeli flags and other items - is laid on the floor in front of a crowd of people who have gathered. ](https://ichef.bbci.co.uk/news/480/cpsprodpb/b4c8/live/5b555c60-8ac4-11f1-801b-9163afadd44a.jpg.webp)AFP via Getty Images\n\nMourners gather in memory of the victims of the Bondi Beach shooting\n\nIn Australia 15 people, including a 10-year-old girl, were killed after [two gunmen opened fire at an event celebrating the Jewish festival of Hanukkah on Bondi Beach](https://www.bbc.co.uk/news/articles/cdjpw0n889yo) in Sydney – the deadliest antisemitic attack on the Jewish diaspora this century.\n\nIn the UK, Melvin Cravitz and Adrian Daulby were killed during an [attack on Heaton Park synagogue](https://www.bbc.co.uk/news/articles/cdxjd7x8y5wo) in Manchester on Yom Kippur, the holiest day in the Jewish calendar.\n\nIn the US, two Israeli embassy staff were [shot dead outside an event for young diplomats at a Jewish museum in Washington DC](https://www.bbc.co.uk/news/articles/c9vgrkdje1ro). A man pleaded guilty to first-degree murder after [a grandmother in Boulder, Colorado, was killed](https://www.bbc.co.uk/news/articles/c2e2ryl13k8o) when Molotov cocktails were, pr"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "Trump administration bans new Chinese humanoid robots",
+                    "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                    "source": "bbc.com",
+                    "summary": "The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels."
+                  },
+                  {
+                    "title": "Japan earthquake kills at least 13 as rescuers race to find survivors",
+                    "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                    "source": "bbc.com",
+                    "summary": "A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall."
+                  },
+                  {
+                    "title": "Saudi Arabia joins US in strikes on Iran-backed militias in Iraq",
+                    "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                    "source": "bbc.com",
+                    "summary": "Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces."
+                  },
+                  {
+                    "title": "Burnham invites Tories and Lib Dems to talks about social care",
+                    "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                    "source": "bbc.com",
+                    "summary": "Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue."
+                  },
+                  {
+                    "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                    "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                    "source": "bbc.com",
+                    "summary": "A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025."
+                  }
+                ],
+                "template": "sections",
+                "headline": "Latest News from BBC"
+              }
+            },
+            {
+              "name": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "Trump administration bans new Chinese humanoid robots",
+                    "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                    "source": "bbc.com",
+                    "summary": "The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels."
+                  },
+                  {
+                    "title": "Japan earthquake kills at least 13 as rescuers race to find survivors",
+                    "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                    "source": "bbc.com",
+                    "summary": "A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall."
+                  },
+                  {
+                    "title": "Saudi Arabia joins US in strikes on Iran-backed militias in Iraq",
+                    "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                    "source": "bbc.com",
+                    "summary": "Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces."
+                  },
+                  {
+                    "title": "Burnham invites Tories and Lib Dems to talks about social care",
+                    "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                    "source": "bbc.com",
+                    "summary": "Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue."
+                  },
+                  {
+                    "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                    "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                    "source": "bbc.com",
+                    "summary": "A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025."
+                  }
+                ],
+                "template": "sections",
+                "headline": "Latest News from BBC"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "Trump administration bans new Chinese humanoid robots",
+                    "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                    "source": "bbc.com",
+                    "summary": "The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels."
+                  },
+                  {
+                    "title": "Japan earthquake kills at least 13 as rescuers race to find survivors",
+                    "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                    "source": "bbc.com",
+                    "summary": "A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall."
+                  },
+                  {
+                    "title": "Saudi Arabia joins US in strikes on Iran-backed militias in Iraq",
+                    "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                    "source": "bbc.com",
+                    "summary": "Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces."
+                  },
+                  {
+                    "title": "Burnham invites Tories and Lib Dems to talks about social care",
+                    "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                    "source": "bbc.com",
+                    "summary": "Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue."
+                  },
+                  {
+                    "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                    "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                    "source": "bbc.com",
+                    "summary": "A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025."
+                  }
+                ],
+                "template": "sections",
+                "headline": "Latest News from BBC"
+              },
+              "result": {
+                "tool": "render_digest",
+                "template": "sections",
+                "markdown": "# Latest News from BBC\n\n## Tổng hợp\n- The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels. - [bbc.com](https://www.bbc.com/news/articles/cp9e2ex3ekyo)\n- A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall. - [bbc.com](https://www.bbc.com/news/articles/cgewg24qgnjo)\n- Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces. - [bbc.com](https://www.bbc.com/news/articles/c70g6y24d76o)\n- Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue. - [bbc.com](https://www.bbc.com/news/articles/c1k1vgx08gko)\n- A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025. - [bbc.com](https://www.bbc.com/news/articles/c4gd240eelmo)\n",
+                "item_count": 5
+              }
+            },
+            {
+              "tool": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "Trump administration bans new Chinese humanoid robots",
+                    "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                    "source": "bbc.com",
+                    "summary": "The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels."
+                  },
+                  {
+                    "title": "Japan earthquake kills at least 13 as rescuers race to find survivors",
+                    "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                    "source": "bbc.com",
+                    "summary": "A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall."
+                  },
+                  {
+                    "title": "Saudi Arabia joins US in strikes on Iran-backed militias in Iraq",
+                    "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                    "source": "bbc.com",
+                    "summary": "Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces."
+                  },
+                  {
+                    "title": "Burnham invites Tories and Lib Dems to talks about social care",
+                    "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                    "source": "bbc.com",
+                    "summary": "Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue."
+                  },
+                  {
+                    "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                    "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                    "source": "bbc.com",
+                    "summary": "A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025."
+                  }
+                ],
+                "template": "sections",
+                "headline": "Latest News from BBC"
+              },
+              "result": {
+                "tool": "render_digest",
+                "template": "sections",
+                "markdown": "# Latest News from BBC\n\n## Tổng hợp\n- The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels. - [bbc.com](https://www.bbc.com/news/articles/cp9e2ex3ekyo)\n- A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall. - [bbc.com](https://www.bbc.com/news/articles/cgewg24qgnjo)\n- Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces. - [bbc.com](https://www.bbc.com/news/articles/c70g6y24d76o)\n- Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue. - [bbc.com](https://www.bbc.com/news/articles/c1k1vgx08gko)\n- A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025. - [bbc.com](https://www.bbc.com/news/articles/c4gd240eelmo)\n",
+                "item_count": 5
+              }
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "assistant_text": "Here is a summary of the latest news from BBC:\n\n### Latest News from BBC\n\n- **[Trump administration bans new Chinese humanoid robots](https://www.bbc.com/news/articles/cp9e2ex3ekyo)**: The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels.\n\n- **[Japan earthquake kills at least 13 as rescuers race to find survivors](https://www.bbc.com/news/articles/cgewg24qgnjo)**: A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall.\n\n- **[Saudi Arabia joins US in strikes on Iran-backed militias in Iraq](https://www.bbc.com/news/articles/c70g6y24d76o)**: Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces.\n\n- **[Burnham invites Tories and Lib Dems to talks about social care](https://www.bbc.com/news/articles/c1k1vgx08gko)**: Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue.\n\n- **[Report on Jewish diaspora finds biggest rise in antisemitism in UK](https://www.bbc.com/news/articles/c4gd240eelmo)**: A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025.",
+          "tool_calls": [],
+          "tool_results": []
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "lookup",
+          "args": {
+            "query": "BBC",
+            "topic": "news",
+            "timeframe": "day"
+          },
+          "result": {
+            "tool": "web_search",
+            "query": "BBC",
+            "topic": "news",
+            "timeframe": "day",
+            "items": [
+              {
+                "title": "Trump administration bans new Chinese humanoid robots",
+                "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                "source": "bbc.com",
+                "summary": "CXMT logo and computer motherboard are seen in this illustration.\n\n## Chinese chipmaker shares surge nearly 470% in blockbuster stock market debut\n\nThe company's shares soared by nearly 470% in its market debut, as the AI boom drives chip demand.\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking. [...] FCC chairman Brendan Carr said the agency was doing its part \"to secure America's critical supply chains\".\n\nThe BBC has contacted the Chinese embassy in Washington for comment.\n\nChinese technology companies have rapidly developed humanoid robots to be used in settings including factories and homes.\n\nThe have also been quick to market their machines to businesses and the public ahead of US humanoid robot rivals like Elon Musk's Tesla and Boston Dynamics.",
+                "score": 0.3082532
+              },
+              {
+                "title": "Japan earthquake: People missing in collapsed mall and ...",
+                "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                "source": "bbc.com",
+                "summary": "## Aid agency gives £250k to Venezuela relief efforts\n\nThe group has been monitoring the country since two earthquakes struck last month.\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking. [...] A person in an orange high-vis overall and a white dog walk into the collapsed rubble of an earthquake.\n\n## Crew honoured by Venezuela president after quake\n\nThree Essex firefighters and their rescue dog Bailey are given medals before flying home.\n\nLang stands in front of a pile of bricks, concrete and rubble  He wears a dark top with UK Fire and Rescue ISAR orange badge.\n\n## Fire crew tell of Venezuela earthquake 'carnage' [...] The quake hit inland on Kyushu island at 16:27 local time (07:27 GMT), with about 300,000 people being told to move to evacuation shelters. There was a brief tsunami warning that was lifted within the hour.\n\nEmergency services said \"many people\" were trapped inside the Aeon Mall in the Kumamoto prefecture.\n\nIn the town of Kashima, \"a shopping complex's second floor collapsed, leaving many people trapped inside,\" the fire department said in a statement.",
+                "score": 0.28037047
+              },
+              {
+                "title": "Iran launches 'attempted surprise attack' on American forces in Middle East, US military says",
+                "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                "source": "bbc.com",
+                "summary": "## 'I fear for wee families' - home heating oil jumps £100 in three weeks\n\nThe Consumer Council for Northern Ireland says the price rise is in direct response to the US-Iran conflict.\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking.",
+                "score": 0.2636911
+              },
+              {
+                "title": "Burnham to hold social care talks with Tories and Lib Dems",
+                "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                "source": "bbc.com",
+                "summary": "## Burnham has no scope to increase borrowing, think tank warns\n\nThe Prime Minister has announced a series of cost-of-living measure since taking office but is facing questions about how he will fund them.\n\nZack Polanski\n\n## Reform UK reports Zack Polanski to police over guillotine T-shirt post\n\nThe post included a photo of a man wearing a top featuring the name \"Nigel\" alongside an image of a guillotine.\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language [...] A person is being pushed in a wheelchair. We can't see anyone's face. The person in the wheelchair is wearing blue jeans and a pink jacket. It looks like one of her trainers has become untied. Pushing them, is a person wearing dark shoes and dark jeans.\n\n## 'No choice' but to approve £1.8m-a-year disability care cuts\n\nChanges include a £10 daily rate for council-arranged transport, which had previously been free.\n\nAmelia Dimoldenberg wearing a T-shirt in a studio with orange curtains [...] Copyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking.",
+                "score": 0.2545835
+              },
+              {
+                "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                "source": "bbc.com",
+                "summary": "## Extra £250m to boost Jewish community safety\n\n### The BBC is in multiple languages\n\n#### Read the BBC In your own language\n\nCopyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. Read about our approach to external linking. [...] Whilst countries differ in their approaches to tackling antisemitism – from toughening laws to improving education – they also identify common experiences, with near universal concern about the role of social media and artificial intelligence.\n\n\"Violent antisemitic attacks don't just start with violence,\" Marina Rosenberg of the US-based Anti-Defamation League, one of the organisations behind the report, told the BBC, adding that they often \"start with words on social media\". [...] A spokesperson for the Board of Deputies of British Jews told the BBC it was urging the government to deliver on measures to \"strengthen Jewish community security, tackle antisemitism in schools, universities and public life, and ensure social media companies are held accountable for the spread of anti-Jewish hatred\".\n\nAn independent review on antisemitism in schools and colleges in England is due to report to the government in the autumn.",
+                "score": 0.2495711
+              }
+            ]
+          }
+        },
+        {
+          "tool": "fetch",
+          "args": {
+            "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo"
+          },
+          "result": {
+            "tool": "read_url",
+            "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+            "items": [
+              {
+                "title": "Trump administration bans new Chinese humanoid robots",
+                "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                "source": "bbc.com",
+                "summary": "[Skip to content](https://www.bbc.com/news/articles/cp9e2ex3ekyo#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Trump administration bans new Chinese humanoid robots\n\n5 hours ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nOsmond ChiaBusiness reporter\n\n![VCG via Getty Images A row of humanoid robots are on display after rolling off the production line at a production facility in China](https://ichef.bbci.co.uk/news/480/cpsprodpb/3b8e/live/23eaf6d0-8ade-11f1-b889-f97dd2fdd738.jpg.webp)VCG via Getty Images\n\nChina is the biggest maker of humanoid robots in the world\n\nThe Trump administration on Tuesday announced a ban on new foreign-made humanoid robot imports to the US over \"unacceptable risks\" to America's national security.\n\nThe move applies to advanced robots - including humanoid and four-legged machines. Many of them are made in China, which is competing with the US to develop robotics and artificial intelligence (AI).\n\nThe Federal Communications Commission (FCC) also banned imports of power inverters - devices used in data centres and solar panels - which it said could also pose a risk to the US economy.\n\nThe Chinese embassy in Washington said Beijing has long opposed the US' \"politicising\" of trade issues and sanctions based on \"groundless pretexts\".\n\nFCC chairman Brendan Carr said the agency was doing its part \"to secure America's critical supply chains\".\n\nThe FCC has added the items to its Covered List - a register of goods and services that are deemed a risk to US national security.\n\nThe ban applies to new foreign-produced advanced robotic devices and power inverters and does not prevent the sale or import of any existing models that had been previously authorised by the FCC.\n\nThe FCC cited concerns that the use of foreign-made inverters could allow overseas firms to turn them off, steal data, facilitate remote access and surveillance by \"foreign government actors, or be otherwise exploited through a cyberattack\".\n\nIt added that the use of robots made outside the US could allow \"malign actors to surveil Americans, enhance the capabilities of foreign intelligence services, or to remotely commandeer the robots\".\n\nThe Chinese embassy in Washington also said Beijing will \"take all necessary measures\" in response to any moves that harm its interests, urging all countries to work together to develop AI \"for the positive and for good\".\n\nIt called on the US to \"abandon its hegemonic mindset, and stop smearing Chinese companies and threatening them with sanctions\".\n\nThe BBC has contacted major Chinese robot manufacturers Unitree, UBTech and AgiBot for comment.\n\n[**Could humanoid robots be heading for the battlefield?**](https://www.bbc.com/news/articles/cedpxwe26l1o)\n\n[**Robots available for rent: But what can they do?**](https://www.bbc.com/news/articles/c4gymkg9lr2o)\n\nChina's exports have come under intense scrutiny by the US as the Trump administration attempts to address trade imbalances with the world's second largest economy.\n\nDespite being the world's biggest exporter of electric vehicles, China has been effectively shut out of the American market by a steep tariff.\n\nWashington has also blocked the sale of cutting-edge US semiconductors to China in a bid to protect national security, slow Beijing's military modernisation and maintain America's lead in AI.\n\nUS Treasury Secretary Scott Bessent has also warned that Chinese AI firms could face sanctions [over allegations that they have stolen American intellectual property](https://www.bbc.com/news/articles/c5ye2gyz0x4o).\n\nIn response the Chinese government has said its country's development of AI was \"the result "
+              }
+            ]
+          }
+        },
+        {
+          "tool": "fetch",
+          "args": {
+            "url": "https://www.bbc.com/news/articles/cgewg24qgnjo"
+          },
+          "result": {
+            "tool": "read_url",
+            "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+            "items": [
+              {
+                "title": "Japan earthquake kills at least 13 as rescuers race to find survivors",
+                "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                "source": "bbc.com",
+                "summary": "[Skip to content](https://www.bbc.com/news/articles/cgewg24qgnjo#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Japan earthquake kills at least 13 as rescuers race to find survivors\n\n4 hours ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nChie Kobayashi,Japan,\n\nOlivia Irelandand\n\nJoel Guinto\n\n![Reuters A birds-eye view of Aeon Mall with broken windows and debris in the carpark ](https://ichef.bbci.co.uk/news/480/cpsprodpb/21e0/live/194fd350-8a73-11f1-b2ab-0dd01740f9f6.jpg.webp)Reuters\n\nThe fire department said the second floor of the mall collapsed, \"leaving many people trapped inside\"\n\nThe death toll from a powerful earthquake in south-west Japan has risen to 13, as rescue workers race to find more survivors from underneath the rubble.\n\nThe magnitude 6.8 quake struck Kumamoto prefecture late on Tuesday, damaging roads and buildings, shutting rail networks, and forcing thousands to evacuate to shelters.\n\nThree of the fatalities are from the Aeon Mall in Kashima, where a portion of the second floor collapsed, the fire department said.\n\nPrime Minister Sanae Takaichi gave her condolences to those who had died and thanked emergency services for their continued efforts.\n\n![Map of Kyushu, Japan, showing the reported intensity of the earthquake shaking. Shading ranges from weak (very light pink) to strong (dark red), with the strongest shaking concentrated around the marked epicentre in central Kyushu near Kumamoto.](https://ichef.bbci.co.uk/news/480/cpsprodpb/eb27/live/25ba1cb0-8a8a-11f1-b2ab-0dd01740f9f6.png.webp)\n\n\"It's a race against time,\" Takaichi said in an update on Wednesday morning.\n\nThe Japan Meteorological Agency (JMA) measured the earthquake magnitude at 7.1 and the US Geological Survey later placed it at 6.8. Quake magnitude figures are often updated as seismologists obtain and analyse new data.\n\nThe quake's shallow epicentre - with a depth of 10 km (six miles) - was about 20km south of Kumamoto city.\n\nIn nearby Kashima, the fire department said the Aeon shopping mall's \"second floor collapsed\".\n\nFootage of the shopping centre shows white smoke rising from the building, as people run into the carpark. Large parts of the mall's exterior have been blown off, exposing the steel beams underneath.\n\nEight people have been rescued from the mall, AFP news agency reported.\n\nIt is unclear how many more are trapped, but local broadcaster NHK reported that the number is \"lower\" than initial reports of 20 to 30.\n\nAeon Mall is a popular nationwide chain that operates about 160 centres across Japan. It holds department stores, boutiques, pharmacies and food courts.\n\nElsewhere, footage aired by NHK showed cracked roads and bridges and several buildings on fire. Train services were suspended and electricity cut off for thousands of homes.\n\n![Reuters An aerial view shows a collapsed bridge due to an earthquake in Yatsushiro City, Kumamoto prefecture, south-western Japan. Photo: 28 July 2026](https://ichef.bbci.co.uk/news/480/cpsprodpb/ef2e/live/6ccd9760-8a91-11f1-b8ee-9b3c26ad07bb.jpg.webp)Reuters\n\nA bridge in the nearby Yatsushiro City partially collapsed after Tuesday's tremor\n\nFelix Umland, a German photography student, was on the 13th floor of a hotel in Kagoshima, about 175km (109 miles) from the quake's epicentre.\n\n\"I just heard glasses flying in the kitchen and everything in the kitchen started breaking. There's not much you can do, it's a pretty hopeless situation. You're looking around waiting for it to stop,\" he told BBC's Newshour programme.\n\n\"In Japan the buildings are built to move with the earth but it feels like the building beneath you turns into liquid. It's "
+              }
+            ]
+          }
+        },
+        {
+          "tool": "fetch",
+          "args": {
+            "url": "https://www.bbc.com/news/articles/c70g6y24d76o"
+          },
+          "result": {
+            "tool": "read_url",
+            "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+            "items": [
+              {
+                "title": "Saudi Arabia joins US in strikes on Iran-backed militias in Iraq",
+                "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                "source": "bbc.com",
+                "summary": "edigitalsurvey.com\n\n# edigitalsurvey.com is blocked\n\nThis page has been blocked by an extension\n\n- Try disabling your extensions.\n\nERR\\_BLOCKED\\_BY\\_CLIENT\n\nReload\n\n\nThis page has been blocked by an extension\n\n![](<Base64-Image-Removed>)![](<Base64-Image-Removed>)\n\n[Skip to content](https://www.bbc.com/news/articles/c70g6y24d76o#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Saudi Arabia joins US in strikes on Iran-backed militias in Iraq\n\n23 minutes ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nDavid Gritten\n\n![AFP Iraqi security forces and emergency personnel work at the site of a US-Saudi air strike north of Muqdadiyah district, in Iraq's Dayala province (29 July 2026)](https://ichef.bbci.co.uk/news/480/cpsprodpb/0514/live/6249cdc0-8b29-11f1-841c-ef08db9db338.jpg.webp)AFP\n\nIraqi security and emergency personnel work at the scene of a strike in Muqdadiyah, Diyala province\n\nSaudi Arabia and the US have carried out strikes against Iran-backed militias in Iraq, in a potential escalation of the Middle East conflict.\n\nUS Central Command (Centcom) said the strikes were against \"Iran-aligned terrorists that the Islamic Revolutionary Guard Corps (IRGC) directed to attack US forces and Saudi energy infrastructure\".\n\nIraq's paramilitary Popular Mobilisation Forces (PMF), which is dominated by Iran-backed Shia militias, said at least 20 of its members had been killed in US-Saudi strikes on its bases.\n\nIt came hours after Centcom said Iran had launched missiles at US forces in the Middle East in an \"attempted surprise attack\", ending a lull in hostilities.\n\nThe US said the Iranian attack occurred at 17:45 EDT (21:45 GMT) on Tuesday, with all missiles \"successfully intercepted\".\n\nThe IRGC said the missiles had targeted a US air base and a command centre in Jordan \"in response to the acts of aggression of the American child-killing army\".\n\nIt also said that naval forces had struck three oil tankers in the Strait of Hormuz after they \"ignored warnings\" and sailed along what it described as an \"unsafe and illegal route\" through the vital Gulf waterway.\n\nCentcom said US and Saudi fighter jets had struck \"multiple terrorist logistics and weapons sites across eastern Iraq in a strong response to over 30 IRGC-directed aerial drone attacks in the last 72 hours\".\n\nIt called the drone attacks \"unwarranted\" and added that they had failed.\n\n\"The IRGC and its terrorist proxies must cease these attacks to avoid further U.S. military response,\" the Centcom statement said.\n\nA spokesman for the Saudi defence ministry, Maj-Gen Turki al-Maliki, also accused \"Iran-backed terrorist militias\" of launching drones from Iraqi territory at oil facilities in the Eastern and Riyadh regions on Monday and Tuesday.\n\nHe said Saudi Arabia, under its \"right to self-defence\", had responded by conducting strikes \"against specific targets belonging to those militias\".\n\n\"The Kingdom of Saudi Arabia reiterates that it does not seek escalation but will respond decisively to any aggression directed against it,\" he added.\n\nThe PMF said in a statement on Wednesday morning that at least 20 of its fighters had been killed and 32 others wounded in US-Saudi strikes on a number of its headquarters in the provinces of Baghdad, Wasit, Nineveh, Basra, Kirkuk, Karbala and Diyala.\n\nAn official told AFP news agency that the strikes in Nineveh, in the north, and in Diyala, in the centre, were the deadliest.\n\nThe PMF condemned what it called the \"the treacherous terrorist attacks\", saying they were \"an extremely serious escalation and a violation of Iraq's sovereignty, targeting its official security institutions\".\n\nThe PMF is a"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "fetch",
+          "args": {
+            "url": "https://www.bbc.com/news/articles/c1k1vgx08gko"
+          },
+          "result": {
+            "tool": "read_url",
+            "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+            "items": [
+              {
+                "title": "Burnham invites Tories and Lib Dems to talks about social care",
+                "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                "source": "bbc.com",
+                "summary": "[Skip to content](https://www.bbc.com/news/articles/c1k1vgx08gko#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Burnham invites Tories and Lib Dems to social care talks\n\n2 hours ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nJoshua Nevett,Political reporterand\n\nAlison Holt,Social affairs editor\n\n![EPA British Prime Minister Andy Burnham looks on during a visit to HM Naval Base with Ukraine's President Volodymyr Zelensky in Portsmouth, Britain, 27 July 2026.](https://ichef.bbci.co.uk/news/480/cpsprodpb/6c40/live/1ded3950-8aac-11f1-951f-a70d41b77a63.jpg.webp)EPA\n\nAndy Burnham has invited the leaders of the Conservatives and the Liberal Democrats for talks on reforming social care in England.\n\nThe prime minister wants to meet Kemi Badenoch and Sir Ed Davey on Wednesday, when he is expected to give a speech saying that finding cross-party common ground will be key to the reform.\n\nLiberal Dem leader Sir Ed said he would attend remotely but Tory leader Badenoch cannot be there and is sending shadow health secretary Stuart Andrew instead.\n\nA Conservative source criticised the short notice invitation, suggesting: \"It's almost like it's only being done for show.\"\n\nBurnham did not invite the leaders of Reform UK or the Green Party of England and Wales.\n\nLast week the prime minister told the BBC the NHS would \"collapse\" if social care was not reformed, saying he would not want to leave office without bringing in \"substantial change\" to the system.\n\nThe prime minister said he would put \"whatever political capital\" he had \"into fixing broken social care\" but did not put a timeline on changes.\n\nBurnham first proposed a universal system of social care in England in 2009 when he was health secretary under former Prime Minister Gordon Brown.\n\nHe suggested a compulsory levy to fund the system and Brown's government also floated the idea of allowing people to defer the payment until after they died, leading to the Tories branding it a \"death tax\".\n\nIn his speech on Wednesday, Burnham is not expected to set out detailed plans for a new system of social care in England.\n\nBut the BBC has been told he will announce he is speeding up the Casey Commission, an independent review led by Baroness Louise Casey which will draw up recommendations to deliver a National Care Service.\n\nAt the speech, he will be joined by Health Secretary Yvette Cooper. Baroness Casey herself will also be there to launch a consultation that will give the public a chance to share their views on social care.\n\nSpeaking ahead of his speech, Burnham said it was \"time to draw a line under people playing politics\" with social care.\n\n\"Last week I said we needed a different kind of politics: problem-solving, not point-scoring,\" he said.\n\n\"Nowhere is that more urgent than social care. For decades, governments have kicked this issue down the road because they've seen it as too risky, too difficult, and too complicated.\n\n\"Politicians might have different views but I'm serious about fixing this issue and to do that, we have to find common ground and listen to others to find a way forward.\"\n\n![PA Media A close-up shot of the hands of an elderly woman. She has them folded on her lap, neatly trimmed and without nail varnish. She is wearing cream linen trousers.](https://ichef.bbci.co.uk/news/480/cpsprodpb/6a7d/live/8859ac30-8ac3-11f1-801b-9163afadd44a.jpg.webp)PA Media\n\nBurnham is expected to announce he is speeding up the Casey Commission\n\nLast week Badenoch wrote to the prime minister saying he should rule out tax rises or increased borrowing to fund social care reform.\n\nA Conservative spokesman said Andrew would attend in Baden"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "fetch",
+          "args": {
+            "url": "https://www.bbc.com/news/articles/c4gd240eelmo"
+          },
+          "result": {
+            "tool": "read_url",
+            "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+            "items": [
+              {
+                "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                "source": "bbc.com",
+                "summary": "[Skip to content](https://www.bbc.com/news/articles/c4gd240eelmo#bbc-main)\n\nSite search\n\n[Home](https://www.bbc.com/)\n\nNews\n\n[Sport](https://www.bbc.com/sport)\n\nBusiness\n\nTechnology\n\n[Health](https://www.bbc.com/health)\n\nCulture\n\nArts\n\nTravel\n\nEarth\n\nAudio\n\nVideo\n\nLive\n\nDocumentaries\n\n[Weather](https://www.bbc.com/weather)\n\n[Newsletters](https://www.bbc.com/newsletters)\n\n[Watch Live](https://www.bbc.com/watch-live-news/)\n\n# Report on Jewish diaspora finds biggest rise in antisemitism in UK\n\n2 hours ago\n\nShare\n\nSave\n\n[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)\n\nJudith Moritz,Special correspondentand\n\nDaniel Wittenberg,Senior producer\n\n![Christopher Furlong/Getty Images Three men wearing Jewish skullcaps - known as a kippahs - embrace in grief on the street after the attack](https://ichef.bbci.co.uk/news/480/cpsprodpb/e549/live/a967d9c0-8ac2-11f1-b95c-97479b8cd0d1.jpg.webp)Christopher Furlong/Getty Images\n\nTwo Jewish men were killed on 2 October 2025 during an attack on Heaton Park Synagogue in Manchester\n\nThe UK recorded the biggest rise in antisemitic incidents last year of any country with a major Jewish population outside Israel, according to a new report.\n\nPublished by the [J7 Large Communities' Task Force Against Antisemitism](https://34d0dc30-7136-4c4b-bee4-d93d1c3c11bd.usrfiles.com/ugd/34d0dc_df70ed62a9ee42a99636df79620a9da4.pdf), the report also found that 2025 had been the deadliest year for Jews living outside Israel in more than three decades.\n\nThe task force is a group of organisations representing the seven largest Jewish diaspora communities.\n\nIt found that antisemitism in Argentina, Australia, Canada, France, Germany, the UK and the US – which together are home to more than 90% of the world's Jewish population outside Israel – remained at record levels.\n\nReported antisemitic incidents across the seven countries have risen by 136% since 2022, the year before the Hamas attacks on southern Israel and the start of the war in Gaza, while violent incidents have risen by 97%.\n\nThe UK was one of only three countries where reported antisemitic incidents increased in 2025, alongside Argentina and Germany. Incidents recorded in the UK rose by 5% compared with the previous year – the largest increase among the seven countries.\n\nAlthough reported incidents fell in 2025 in the US, Australia, Canada and France compared with 2024, every country remained significantly above levels before 7 October 2023.\n\nIn 2025, 20 people were killed in antisemitic attacks, the highest annual death toll since the bombing of a Jewish community centre in the Argentinian capital Buenos Aires in 1994.\n\n![AFP via Getty Images A large arched building in the background says \"Bondi Pavilion\". In the foreground, a large collection of tributes - made of of flowers, Israeli flags and other items - is laid on the floor in front of a crowd of people who have gathered. ](https://ichef.bbci.co.uk/news/480/cpsprodpb/b4c8/live/5b555c60-8ac4-11f1-801b-9163afadd44a.jpg.webp)AFP via Getty Images\n\nMourners gather in memory of the victims of the Bondi Beach shooting\n\nIn Australia 15 people, including a 10-year-old girl, were killed after [two gunmen opened fire at an event celebrating the Jewish festival of Hanukkah on Bondi Beach](https://www.bbc.co.uk/news/articles/cdjpw0n889yo) in Sydney – the deadliest antisemitic attack on the Jewish diaspora this century.\n\nIn the UK, Melvin Cravitz and Adrian Daulby were killed during an [attack on Heaton Park synagogue](https://www.bbc.co.uk/news/articles/cdxjd7x8y5wo) in Manchester on Yom Kippur, the holiest day in the Jewish calendar.\n\nIn the US, two Israeli embassy staff were [shot dead outside an event for young diplomats at a Jewish museum in Washington DC](https://www.bbc.co.uk/news/articles/c9vgrkdje1ro). A man pleaded guilty to first-degree murder after [a grandmother in Boulder, Colorado, was killed](https://www.bbc.co.uk/news/articles/c2e2ryl13k8o) when Molotov cocktails were, pr"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "format",
+          "args": {
+            "items": [
+              {
+                "title": "Trump administration bans new Chinese humanoid robots",
+                "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                "source": "bbc.com",
+                "summary": "The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels."
+              },
+              {
+                "title": "Japan earthquake kills at least 13 as rescuers race to find survivors",
+                "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                "source": "bbc.com",
+                "summary": "A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall."
+              },
+              {
+                "title": "Saudi Arabia joins US in strikes on Iran-backed militias in Iraq",
+                "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                "source": "bbc.com",
+                "summary": "Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces."
+              },
+              {
+                "title": "Burnham invites Tories and Lib Dems to talks about social care",
+                "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                "source": "bbc.com",
+                "summary": "Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue."
+              },
+              {
+                "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                "source": "bbc.com",
+                "summary": "A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025."
+              }
+            ],
+            "template": "sections",
+            "headline": "Latest News from BBC"
+          },
+          "result": {
+            "tool": "render_digest",
+            "template": "sections",
+            "markdown": "# Latest News from BBC\n\n## Tổng hợp\n- The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels. - [bbc.com](https://www.bbc.com/news/articles/cp9e2ex3ekyo)\n- A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall. - [bbc.com](https://www.bbc.com/news/articles/cgewg24qgnjo)\n- Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces. - [bbc.com](https://www.bbc.com/news/articles/c70g6y24d76o)\n- Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue. - [bbc.com](https://www.bbc.com/news/articles/c1k1vgx08gko)\n- A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025. - [bbc.com](https://www.bbc.com/news/articles/c4gd240eelmo)\n",
+            "item_count": 5
+          }
+        },
+        {
+          "tool": "format",
+          "args": {
+            "items": [
+              {
+                "title": "Trump administration bans new Chinese humanoid robots",
+                "url": "https://www.bbc.com/news/articles/cp9e2ex3ekyo",
+                "source": "bbc.com",
+                "summary": "The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels."
+              },
+              {
+                "title": "Japan earthquake kills at least 13 as rescuers race to find survivors",
+                "url": "https://www.bbc.com/news/articles/cgewg24qgnjo",
+                "source": "bbc.com",
+                "summary": "A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall."
+              },
+              {
+                "title": "Saudi Arabia joins US in strikes on Iran-backed militias in Iraq",
+                "url": "https://www.bbc.com/news/articles/c70g6y24d76o",
+                "source": "bbc.com",
+                "summary": "Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces."
+              },
+              {
+                "title": "Burnham invites Tories and Lib Dems to talks about social care",
+                "url": "https://www.bbc.com/news/articles/c1k1vgx08gko",
+                "source": "bbc.com",
+                "summary": "Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue."
+              },
+              {
+                "title": "Report on Jewish diaspora finds biggest rise in antisemitism in UK",
+                "url": "https://www.bbc.com/news/articles/c4gd240eelmo",
+                "source": "bbc.com",
+                "summary": "A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025."
+              }
+            ],
+            "template": "sections",
+            "headline": "Latest News from BBC"
+          },
+          "result": {
+            "tool": "render_digest",
+            "template": "sections",
+            "markdown": "# Latest News from BBC\n\n## Tổng hợp\n- The Trump administration announced a ban on new foreign-made humanoid robot imports to the US, citing national security risks. The ban applies to advanced robots, many of which are made in China, and includes power inverters used in data centers and solar panels. - [bbc.com](https://www.bbc.com/news/articles/cp9e2ex3ekyo)\n- A powerful earthquake in Japan's Kumamoto prefecture has killed at least 13 people, with rescue efforts ongoing to find survivors trapped under rubble. The quake caused significant damage, including the collapse of a shopping mall. - [bbc.com](https://www.bbc.com/news/articles/cgewg24qgnjo)\n- Saudi Arabia and the US conducted strikes against Iran-backed militias in Iraq, escalating tensions in the region. The strikes were in response to missile attacks directed at US forces. - [bbc.com](https://www.bbc.com/news/articles/c70g6y24d76o)\n- Andy Burnham has invited Conservative and Liberal Democrat leaders to discuss social care reform in England, emphasizing the need for cross-party cooperation to address the issue. - [bbc.com](https://www.bbc.com/news/articles/c1k1vgx08gko)\n- A report reveals that the UK experienced the largest increase in antisemitic incidents among major Jewish populations outside Israel, with a 5% rise in reported incidents in 2025. - [bbc.com](https://www.bbc.com/news/articles/c4gd240eelmo)\n",
+            "item_count": 5
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-07-29T17:26:21"
+}
