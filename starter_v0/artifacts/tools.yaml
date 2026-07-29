@@ -28,7 +28,7 @@ tools:
       required: [screenname]
 
   - name: social_search
-    description: "Tìm trên mạng xã hội."
+    description: "Tìm kiếm bài đăng trên mạng xã hội. Đặt search_type='Latest' khi tìm bài đăng gần đây. Đặt search_type='Top' khi tìm bài đăng nổi bật."
     parameters:
       type: object
       properties:
@@ -38,7 +38,7 @@ tools:
       required: [query]
 
   - name: lookup
-    description: "Tra cứu thông tin trên internet."
+    description: "Tra cứu bài báo, tin tức tổng hợp trên internet. Đặt topic='news' khi tìm tin tức. KHÔNG dùng tool này để tìm bài đăng Twitter/MXH."
     parameters:
       type: object
       properties:
@@ -79,7 +79,7 @@ tools:
 
   # ---------------- Bonus tools ----------------
   - name: send
-    description: "Gửi một đoạn văn bản đi."
+    description: "Dùng tool clarify để yêu cầu người dùng xác nhận lại nội dung muốn gửi. Chỉ gửi sau khi có xác nhận."
     parameters:
       type: object
       properties:
@@ -116,3 +116,15 @@ tools:
         max_pages: {type: integer, default: 5, description: "Số trang"}
         max_chars: {type: integer, default: 8000, description: "Số ký tự"}
       required: [arxiv_url]
+
+  # ---------------- Team tools ----------------
+  - name: summary
+    description: "Tóm tắt nội dung văn bản thô (bài báo, tweet, bài viết). Dùng sau khi đã fetch nội dung từ URL. KHÔNG dùng để tìm kiếm — hãy dùng lookup hoặc fetch trước."
+    parameters:
+      type: object
+      properties:
+        text: {type: string, default: "", description: "Nội dung thô cần tóm tắt"}
+        style: {type: string, enum: [brief, bullets, headline], default: "brief", description: "Kiểu tóm tắt: brief (đoạn ngắn), bullets (gạch đầu dòng), headline (1 câu)"}
+        language: {type: string, enum: [vi, en], default: "vi", description: "Ngôn ngữ đầu ra: vi (tiếng Việt) hoặc en (tiếng Anh)"}
+        max_words: {type: integer, default: 150, description: "Số từ tối đa (chỉ áp dụng với style brief)"}
+      required: [text]
