@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-07-29T17:10:52",
+  "turns": [
+    {
+      "started_at": "2026-07-29T17:11:10",
+      "user": "tìm thông tin về tôi \n",
+      "status": "waiting_for_user",
+      "assistant_text": "Bạn có thể cung cấp thêm chi tiết về thông tin bạn muốn tìm kiếm không?",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "clarify",
+              "args": {
+                "question": "Bạn có thể cung cấp thêm chi tiết về thông tin bạn muốn tìm kiếm không?",
+                "response_type": "text"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "clarify",
+              "args": {
+                "question": "Bạn có thể cung cấp thêm chi tiết về thông tin bạn muốn tìm kiếm không?",
+                "response_type": "text"
+              },
+              "result": {
+                "tool": "ask_user",
+                "question": "Bạn có thể cung cấp thêm chi tiết về thông tin bạn muốn tìm kiếm không?",
+                "response_type": "text",
+                "options": [],
+                "awaiting_user": true
+              }
+            }
+          ]
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "clarify",
+          "args": {
+            "question": "Bạn có thể cung cấp thêm chi tiết về thông tin bạn muốn tìm kiếm không?",
+            "response_type": "text"
+          },
+          "result": {
+            "tool": "ask_user",
+            "question": "Bạn có thể cung cấp thêm chi tiết về thông tin bạn muốn tìm kiếm không?",
+            "response_type": "text",
+            "options": [],
+            "awaiting_user": true
+          }
+        }
+      ],
+      "ended_at": "2026-07-29T17:11:12"
+    }
+  ],
+  "updated_at": "2026-07-29T17:11:12"
+}

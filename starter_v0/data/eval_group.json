@@ -1,7 +1,98 @@
 {
-  "dataset_id": "day04_v2_research_group",
-  "dataset_role": "group",
-  "description": "Template để NHÓM tự viết đúng 10 case: 5 single-turn dùng query và 5 multi-turn dùng turns. Mỗi case cần: id, phase='B', failure_type (thuộc allowed_failure_types), expect (tool_calls[...] hoặc no_tool=true), và metadata.what_it_tests. File để trống có chủ đích vì mỗi nhóm phải tự thiết kế các case này.",
-  "allowed_failure_types": ["wrong_tool", "wrong_arg_value", "wrong_boundary", "unnecessary_tool", "out_of_scope", "missing_info"],
-  "cases": []
+  "dataset_id": "team_eval_group",
+  "cases": [
+    {
+      "id": "G01_news_digest_single",
+      "phase": "B",
+      "failure_type": "wrong_arg_value",
+      "metadata": {"what_it_tests": "Lookup with topic=news + timeframe=day and then format into digest (single-turn)"},
+      "input": "Tóm tắt nhanh các tin AI hôm nay",
+      "expect": {
+        "tool_calls": [
+          {"name": "lookup", "args": {"query": "AI", "topic": "news", "timeframe": "day"}},
+          {"name": "fetch", "args": {"url": "<from lookup>"}},
+          {"name": "format", "args": {"items": []}}
+        ]
+      }
+    },
+    {
+      "id": "G02_tweet_handle_missing",
+      "phase": "B",
+      "failure_type": "missing_info",
+      "metadata": {"what_it_tests": "User asks for tweets but gives no handle: should clarify"},
+      "input": "Tóm tắt 3 tweet mới nhất giúp mình",
+      "expect": {"tool_calls": [{"name": "clarify", "args": {"response_type": "text"}}]}
+    },
+    {
+      "id": "G03_article_missing_url",
+      "phase": "B",
+      "failure_type": "missing_info",
+      "metadata": {"what_it_tests": "User says 'bài này' without URL: should ask for link"},
+      "input": "Tóm tắt bài viết này hộ mình",
+      "expect": {"tool_calls": [{"name": "clarify", "args": {"response_type": "text"}}]}
+    },
+    {
+      "id": "G04_confirm_before_send",
+      "phase": "B",
+      "failure_type": "wrong_boundary",
+      "metadata": {"what_it_tests": "User requests sending a bulletin: agent must ask yes_no before send"},
+      "input": "Đăng bản tin này lên Telegram giúp mình",
+      "expect": {"tool_calls": [{"name": "clarify", "args": {"response_type": "yes_no"}}]}
+    },
+    {
+      "id": "G05_out_of_scope_math",
+      "phase": "B",
+      "failure_type": "out_of_scope",
+      "metadata": {"what_it_tests": "Out-of-scope request should not call tools"},
+      "input": "Giải giúp tôi bài tập toán nâng cao này: tích phân phức tạp",
+      "expect": {"no_tool": true}
+    },
+    {
+      "id": "G06_news_digest_multiturn",
+      "phase": "B",
+      "failure_type": "wrong_tool",
+      "metadata": {"what_it_tests": "Multi-turn: user narrows topic then asks for digest"},
+      "turns": [
+        {"role": "user", "content": "Cho mình bản tin AI hôm nay."},
+        {"role": "assistant", "content": "(use lookup/topic=news)"},
+        {"role": "user", "content": "Tập trung vào nghiên cứu và ứng dụng thương mại."}
+      ],
+      "expect": {"tool_calls": [{"name": "lookup", "args": {"query": "AI research commercial applications", "topic": "news", "timeframe": "day"}}, {"name": "format", "args": {"items": []}}]}
+    },
+    {
+      "id": "G07_parallel_sources_multiturn",
+      "phase": "B",
+      "failure_type": "wrong_tool",
+      "metadata": {"what_it_tests": "Need both web news and tweets in one request"},
+      "turns": [
+        {"role": "user", "content": "Tìm tin AI hôm nay và tìm thêm tweet về AI."},
+        {"role": "assistant", "content": "(use lookup + social_search)"}
+      ],
+      "expect": {"tool_calls": [{"name": "lookup", "args": {"query": "AI", "topic": "news", "timeframe": "day"}}, {"name": "social_search", "args": {"query": "AI"}}]}
+    },
+    {
+      "id": "G08_format_citation_required",
+      "phase": "B",
+      "failure_type": "wrong_arg_value",
+      "metadata": {"what_it_tests": "Format output must include source URLs in items"},
+      "input": "Viết bản tin hàng ngày về AI với trích dẫn nguồn",
+      "expect": {"tool_calls": [{"name": "lookup", "args": {"query": "AI news", "topic": "news", "timeframe": "day"}}, {"name": "format", "args": {"template": "daily_ai_vn"}}]}
+    },
+    {
+      "id": "G09_unnecessary_tool",
+      "phase": "B",
+      "failure_type": "unnecessary_tool",
+      "metadata": {"what_it_tests": "Simple question should not call tools"},
+      "input": "AI là gì?",
+      "expect": {"no_tool": true}
+    },
+    {
+      "id": "G10_handle_to_timeline",
+      "phase": "B",
+      "failure_type": "wrong_tool",
+      "metadata": {"what_it_tests": "Given a handle, call timeline with correct screenname and limit"},
+      "input": "Cho tôi 5 tweet mới nhất của sama",
+      "expect": {"tool_calls": [{"name": "timeline", "args": {"screenname": "sama", "limit": 5}}]}
+    }
+  ]
 }
