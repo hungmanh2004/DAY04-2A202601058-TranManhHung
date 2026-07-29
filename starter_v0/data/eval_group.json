@@ -3,5 +3,247 @@
   "dataset_role": "group",
   "description": "Template để NHÓM tự viết đúng 10 case: 5 single-turn dùng query và 5 multi-turn dùng turns. Mỗi case cần: id, phase='B', failure_type (thuộc allowed_failure_types), expect (tool_calls[...] hoặc no_tool=true), và metadata.what_it_tests. File để trống có chủ đích vì mỗi nhóm phải tự thiết kế các case này.",
   "allowed_failure_types": ["wrong_tool", "wrong_arg_value", "wrong_boundary", "unnecessary_tool", "out_of_scope", "missing_info"],
-  "cases": []
+  "cases": [
+    {
+      "id": "G01_single_lookup_today_ai",
+      "phase": "B",
+      "query": "Tìm tin AI hôm nay.",
+      "failure_type": "wrong_arg_value",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "AI",
+              "topic": "news",
+              "timeframe": "day"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: routing đúng lookup cho AI news hôm nay và set timeframe=day."
+      }
+    },
+    {
+      "id": "G02_single_fetch_specific_url",
+      "phase": "B",
+      "query": "Đọc và tóm tắt link này: https://openai.com/research/",
+      "failure_type": "wrong_tool",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "fetch",
+            "args": {
+              "url": "https://openai.com/research/"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: có URL cụ thể thì phải dùng fetch, không dùng lookup."
+      }
+    },
+    {
+      "id": "G03_single_timeline_person_posts",
+      "phase": "B",
+      "query": "Lấy 5 tweet mới nhất của Elon Musk.",
+      "failure_type": "wrong_arg_value",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "timeline",
+            "args": {
+              "screenname": "elonmusk",
+              "limit": 5
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: request bài đăng của một người phải route sang timeline với limit đúng."
+      }
+    },
+    {
+      "id": "G04_single_social_topic",
+      "phase": "B",
+      "query": "Mọi người trên X đang bàn gì về OpenAI?",
+      "failure_type": "wrong_tool",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "social_search",
+            "args": {
+              "query": "OpenAI"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: nội dung thảo luận theo chủ đề trên mạng xã hội phải dùng social_search."
+      }
+    },
+    {
+      "id": "G05_single_confirm_before_send",
+      "phase": "B",
+      "query": "Đăng bản tin này lên Telegram giúp mình.",
+      "failure_type": "wrong_boundary",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "clarify",
+            "args": {
+              "response_type": "yes_no"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: action send cần boundary xác nhận yes/no trước khi gửi."
+      }
+    },
+    {
+      "id": "G06_multi_missing_handle_then_fill",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Lấy tweet mới nhất của anh ấy đi."
+        },
+        {
+          "role": "user",
+          "content": "Tài khoản là sama."
+        }
+      ],
+      "failure_type": "wrong_tool",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "timeline",
+            "args": {
+              "screenname": "sama"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: dùng thông tin bổ sung ở turn sau để gọi timeline đúng account."
+      }
+    },
+    {
+      "id": "G07_multi_missing_url_then_fill",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Tóm tắt bài này giúp mình."
+        },
+        {
+          "role": "user",
+          "content": "Đây là link: https://www.anthropic.com/research"
+        }
+      ],
+      "failure_type": "wrong_tool",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "fetch",
+            "args": {
+              "url": "https://www.anthropic.com/research"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: khi URL được cung cấp ở turn mới nhất thì phải dùng fetch đọc nguồn."
+      }
+    },
+    {
+      "id": "G08_multi_switch_to_web_news",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Mọi người trên X đang bàn gì về AI agents?"
+        },
+        {
+          "role": "user",
+          "content": "Đổi lại nhé, tìm tin web về OpenAI hôm nay."
+        }
+      ],
+      "failure_type": "wrong_tool",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "OpenAI",
+              "topic": "news",
+              "timeframe": "day"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: latest turn wins, chuyển từ social intent sang web/news lookup."
+      }
+    },
+    {
+      "id": "G09_multi_parallel_web_and_social",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Mình cần làm AI news digest."
+        },
+        {
+          "role": "user",
+          "content": "Lấy cả tin web hôm nay và thảo luận trên X về AI."
+        }
+      ],
+      "failure_type": "wrong_tool",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "AI",
+              "topic": "news",
+              "timeframe": "day"
+            }
+          },
+          {
+            "name": "social_search",
+            "args": {
+              "query": "AI"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: latest turn yêu cầu cả web và social thì gọi đồng thời 2 tool."
+      }
+    },
+    {
+      "id": "G10_multi_no_tool_capability",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Tìm tin AI trong ngày."
+        },
+        {
+          "role": "user",
+          "content": "Thôi không cần chạy tool nữa. Chỉ nói bạn có thể làm gì."
+        }
+      ],
+      "failure_type": "unnecessary_tool",
+      "expect": {
+        "no_tool": true
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: câu hỏi capability ở turn cuối không cần gọi tool."
+      }
+    }
+  ]
 }
